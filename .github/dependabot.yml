@@ -12,6 +12,7 @@ updates:
     commit-message:
       prefix: 'build(deps)'
       prefix-development: 'build(deps-dev)'
+    open-pull-requests-limit: 100
 
   - package-ecosystem: 'github-actions'
     directory: '/'
@@ -20,3 +21,4 @@ updates:
     commit-message:
       prefix: 'build(deps)'
       prefix-development: 'build(deps-dev)'
+    open-pull-requests-limit: 100
