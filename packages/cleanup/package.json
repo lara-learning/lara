@@ -9,7 +9,7 @@
   "types": "lib/index.d.ts",
   "scripts": {},
   "dependencies": {
-    "jsonwebtoken": "^9.0.2"
+    "jsonwebtoken": "^9.0.2",
     "graphql": "^16.14.2",
     "graphql-request": "^7.4.0"
   },
