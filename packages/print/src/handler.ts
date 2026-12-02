@@ -1,6 +1,8 @@
 import { Lambda } from '@aws-sdk/client-lambda'
 import AdmZip from 'adm-zip'
 import { Handler } from 'aws-lambda'
+import { tmpdir } from 'node:os'
+import { dirname, join } from 'node:path'
 import chromium from '@sparticuz/chromium'
 import { defaultArgs, launch, Browser, Page } from 'puppeteer-core'
 
@@ -22,12 +24,24 @@ const lambda = new Lambda({
 
 const launchBrowser = async (): Promise<Browser> => {
   const headlessMode: boolean | 'shell' = IS_OFFLINE ? true : 'shell'
+  const executablePath = await chromium.executablePath()
+
+  const libraryPaths = [join(tmpdir(), 'al2023', 'lib'), dirname(executablePath), process.env.LD_LIBRARY_PATH]
+    .filter(Boolean)
+    .join(':')
 
   return launch({
-    args: await defaultArgs({ args: chromium.args, headless: headlessMode }),
-    executablePath: await chromium.executablePath(),
+    args: await defaultArgs({
+      args: chromium.args,
+      headless: headlessMode,
+    }),
+    executablePath,
     headless: headlessMode,
     acceptInsecureCerts: true,
+    env: {
+      ...process.env,
+      LD_LIBRARY_PATH: libraryPaths,
+    },
   })
 }
 
