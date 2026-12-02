@@ -4,7 +4,7 @@ import { Handler } from 'aws-lambda'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import chromium from '@sparticuz/chromium'
-import { launch, Browser, Page } from 'puppeteer-core'
+import { defaultArgs, launch, Browser, Page } from 'puppeteer-core'
 
 import { EmailPayload, PrintData, PrintPayload } from '@lara/api'
 
@@ -31,7 +31,10 @@ const launchBrowser = async (): Promise<Browser> => {
     .join(':')
 
   return launch({
-    args: chromium.args,
+    args: await defaultArgs({
+      args: chromium.args,
+      headless: headlessMode,
+    }),
     executablePath,
     headless: headlessMode,
     acceptInsecureCerts: true,
