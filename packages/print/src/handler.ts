@@ -8,8 +8,8 @@ import { defaultArgs, launch, Browser, Page } from 'puppeteer-core'
 
 import { EmailPayload, PrintData, PrintPayload } from '@lara/api'
 
-import { getExport, saveAttachments } from './s3'
-import { createPDF } from './create-pdf'
+import { getExport, saveAttachments } from './s3.js'
+import { createPDF } from './create-pdf.js'
 
 const { IS_OFFLINE, EMAIL_FUNCTION, FRONTEND_URL } = process.env
 
