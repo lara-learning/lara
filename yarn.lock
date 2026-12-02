@@ -2319,6 +2319,13 @@
     "@hapi/bourne" "^3.0.0"
     "@hapi/hoek" "^11.0.2"
 
+"@hnw/date-tibetan@^1.0.2":
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/@hnw/date-tibetan/-/date-tibetan-1.0.2.tgz#708a7e1f6e69456da5e64ddd7c05adfa781aace7"
+  integrity sha512-BlN5wLlbjuBso/D7JbpRC5nizJkXi2WXmayZOJL3dc9R3a6RoCeIFp0aowqMdIcuETF2qpOM1OBoP6rUgW1eBg==
+  dependencies:
+    astronomia "^4.1.0"
+
 "@humanfs/core@^0.19.2":
   version "0.19.2"
   resolved "https://registry.yarnpkg.com/@humanfs/core/-/core-0.19.2.tgz#a8272ca03b2acf492670222b2320b6c421bfde60"
@@ -5539,10 +5546,15 @@ assign-symbols@^1.0.0:
   resolved "https://registry.yarnpkg.com/assign-symbols/-/assign-symbols-1.0.0.tgz#59667f41fadd4f20ccbc2bb96b8d4f7f78ec0367"
   integrity sha512-Q+JC7Whu8HhmTdBph/Tq59IoRtoy6KAm5zzPv00WdujX82lbAL8K7WVjne7vdCsAmbF4AYaDOPyO3k0kl8qIrw==
 
-astronomia@^4.1.0, astronomia@^4.1.1:
+astronomia@^4.1.0:
   version "4.2.0"
   resolved "https://registry.yarnpkg.com/astronomia/-/astronomia-4.2.0.tgz#81cc02a57af70915d9b8240bbb5f4caa0997d2b2"
   integrity sha512-mTvpBGyXB80aSsDhAAiuwza5VqAyqmj5yzhjBrFhRy17DcWDzJrb8Vdl4Sm+g276S+mY7bk/5hi6akZ5RQFeHg==
+
+astronomia@^4.3.0:
+  version "4.3.1"
+  resolved "https://registry.yarnpkg.com/astronomia/-/astronomia-4.3.1.tgz#0f85d46c13e4f26c01dbb6bb25c6ca03fc72638a"
+  integrity sha512-P8FuwL/SO5P1/o59EY/GRCzuCWo+y5/uhP0gKtSFTiMXWQTtdojJTmqAhus8P+Xpd4a+6bS46Rib7WYfKyaJOQ==
 
 async-function@^1.0.0:
   version "1.0.0"
@@ -6044,12 +6056,12 @@ cachedir@^2.3.0:
   resolved "https://registry.yarnpkg.com/cachedir/-/cachedir-2.4.0.tgz#7fef9cf7367233d7c88068fe6e34ed0d355a610d"
   integrity sha512-9EtFOZR8g22CL7BWjJ9BUx1+A/djkofnyW3aOXZORNW2kxoUpx2h+uN2cOqwPmFhnpVmxg+KW2OjOSgChTEvsQ==
 
-caldate@^2.0.5:
-  version "2.0.5"
-  resolved "https://registry.yarnpkg.com/caldate/-/caldate-2.0.5.tgz#570263ce14128668ae2b55f01616c4199936add1"
-  integrity sha512-JndhrUuDuE975KUhFqJaVR1OQkCHZqpOrJur/CFXEIEhWhBMjxO85cRSK8q4FW+B+yyPq6GYua2u4KvNzTcq0w==
+caldate@^2.1.0:
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/caldate/-/caldate-2.1.0.tgz#85b237dd4d200af3117985645891a5d3794b7441"
+  integrity sha512-RtO0e0m5Qk36Qqd038V1qn6f8esmbmK16fYlGj9wlack3CD1VGzFJ7B4HacVOprbPkyCR+P3JHnlTYGoMpJUVQ==
   dependencies:
-    moment-timezone "^0.5.43"
+    moment-timezone "^0.6.6"
 
 call-bind-apply-helpers@1.0.2, call-bind-apply-helpers@^1.0.1, call-bind-apply-helpers@^1.0.2:
   version "1.0.2"
@@ -7041,22 +7053,22 @@ dataloader@^2.2.3:
   resolved "https://registry.yarnpkg.com/dataloader/-/dataloader-2.2.3.tgz#42d10b4913515f5b37c6acedcb4960d6ae1b1517"
   integrity sha512-y2krtASINtPFS1rSDjacrFgn1dcUuoREVabwlOGOe4SdxenREqwjwjElAdwvbGM7kgZz9a3KVicWR7vcz8rnzA==
 
-date-bengali-revised@^2.0.2:
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/date-bengali-revised/-/date-bengali-revised-2.0.2.tgz#4de6cbb7501a99bb1b1795f9fa4cd72da06c7d23"
-  integrity sha512-q9iDru4+TSA9k4zfm0CFHJj6nBsxP7AYgWC/qodK/i7oOIlj5K2z5IcQDtESfs/Qwqt/xJYaP86tkazd/vRptg==
+date-bengali-revised@^2.1.0:
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/date-bengali-revised/-/date-bengali-revised-2.1.0.tgz#b15cedd6496bfead0282b309fe5d1a18234ee653"
+  integrity sha512-A/+Bo0lQY8ZaOjIgqxF+qii3b5911HyBGzfYkjQpa3EWsH+kj8gks675D73vzTp4XIuEQqtTg4h+7pJh0sHbuw==
 
-date-chinese@^2.1.4:
-  version "2.1.4"
-  resolved "https://registry.yarnpkg.com/date-chinese/-/date-chinese-2.1.4.tgz#f471af3b72525b6005a16ec4e544a53b28c8e656"
-  integrity sha512-WY+6+Qw92ZGWFvGtStmNQHEYpNa87b8IAQ5T8VKt4wqrn24lBXyyBnWI5jAIyy7h/KVwJZ06bD8l/b7yss82Ww==
+date-chinese@^2.2.0:
+  version "2.2.2"
+  resolved "https://registry.yarnpkg.com/date-chinese/-/date-chinese-2.2.2.tgz#aaaa5c9f11a9d9ab472c56f09e2cce56dada7e66"
+  integrity sha512-weMcNWm+v01WBAh3J9CZiqe79890+Yf2m0EYAmvThl0scxsZwhLB2dlD6+Ql2L6BY4wBfAxPpa+FtJYbYD5jeg==
   dependencies:
-    astronomia "^4.1.0"
+    astronomia "^4.3.0"
 
-date-easter@^1.0.3:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/date-easter/-/date-easter-1.0.3.tgz#b7e01f2d2b7cabd9451f8dd09377f76b8de46442"
-  integrity sha512-aOViyIgpM4W0OWUiLqivznwTtuMlD/rdUWhc5IatYnplhPiWrLv75cnifaKYhmQwUBLAMWLNG4/9mlLIbXoGBQ==
+date-easter@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/date-easter/-/date-easter-1.1.0.tgz#d7706c2d1677680ff55263c18dddf6733054d816"
+  integrity sha512-uy13sHOXDrw9ewFdBhHWdLOcDOE3Hk08Bn5DrVYGdcCPy524D86BaaDtKKlpW7IqfI5btOzsTYxnCq+eZQe+Gg==
 
 date-fns-tz@3.2.0:
   version "3.2.0"
@@ -7068,28 +7080,29 @@ date-fns@4.1.0:
   resolved "https://registry.yarnpkg.com/date-fns/-/date-fns-4.1.0.tgz#64b3d83fff5aa80438f5b1a633c2e83b8a1c2d14"
   integrity sha512-Ukq0owbQXxa/U3EGtsdVBkR1w7KOQ5gIBqdH2hkvknzZPYvBxb/aa6E8L7tmjFtkwZBu3UXBbjIgPo/Ez4xaNg==
 
-date-holidays-parser@^3.4.7:
-  version "3.4.7"
-  resolved "https://registry.yarnpkg.com/date-holidays-parser/-/date-holidays-parser-3.4.7.tgz#301b32a83e8ca7b658e7d490a3ca27f2bfdb2c6e"
-  integrity sha512-h09ZEtM6u5cYM6m1bX+1Ny9f+nLO9KVZUKNPEnH7lhbXYTfqZogaGTnhONswGeIJFF91UImIftS3CdM9HLW5oQ==
+date-holidays-parser@^3.7.0:
+  version "3.7.0"
+  resolved "https://registry.yarnpkg.com/date-holidays-parser/-/date-holidays-parser-3.7.0.tgz#13f582e243648fad10ffdfcf0eac4c5043bc036b"
+  integrity sha512-41qmuFwuiOE7qwIQCbmF+/WyHc7+eeBWje/3yMiT8pGdSXs+RpXAfY1i6ZD+/6x4ZJPiorwd8V2B4jbjQL09iw==
   dependencies:
-    astronomia "^4.1.1"
-    caldate "^2.0.5"
-    date-bengali-revised "^2.0.2"
-    date-chinese "^2.1.4"
-    date-easter "^1.0.3"
+    "@hnw/date-tibetan" "^1.0.2"
+    astronomia "^4.3.0"
+    caldate "^2.1.0"
+    date-bengali-revised "^2.1.0"
+    date-chinese "^2.2.0"
+    date-easter "^1.1.0"
     deepmerge "^4.3.1"
-    jalaali-js "^1.2.7"
-    moment-timezone "^0.5.47"
+    jalaali-js "^2.0.1"
+    moment-timezone "^0.6.6"
 
-date-holidays@3.25.1:
-  version "3.25.1"
-  resolved "https://registry.yarnpkg.com/date-holidays/-/date-holidays-3.25.1.tgz#83b3a92be3b22c0ccfb2526222951b1bca20d1da"
-  integrity sha512-PcZjMd41yGaGZRj11lXTqWQm2Wq9A2/VzsR9XObOOJlkgYs9dg/e40QAt2DLk+9TsvPdfFRyDoTpfM1vj4DryQ==
+date-holidays@3.40.0:
+  version "3.40.0"
+  resolved "https://registry.yarnpkg.com/date-holidays/-/date-holidays-3.40.0.tgz#9a59d07a7ae3f05482a6a3f375091ca9e179f27b"
+  integrity sha512-80YUTZpteFgHemDOJTB1d6O0qRW5bZmZzYCp183RSM0kMirOFEjZMWFS29w+pcUSmaBfFje2uuFqap4s73sgpQ==
   dependencies:
-    date-holidays-parser "^3.4.7"
-    js-yaml "^4.1.0"
-    lodash "^4.17.21"
+    date-holidays-parser "^3.7.0"
+    js-yaml "^5.5.0"
+    lodash "^4.18.1"
     prepin "^1.0.3"
 
 dateformat@^3.0.3:
@@ -10137,10 +10150,10 @@ jake@^10.8.5:
     filelist "^1.0.4"
     picocolors "^1.1.1"
 
-jalaali-js@^1.2.7:
-  version "1.2.8"
-  resolved "https://registry.yarnpkg.com/jalaali-js/-/jalaali-js-1.2.8.tgz#dfc80398a0c4b4182f3eb883363b3b621e7a3878"
-  integrity sha512-Jl/EwY84JwjW2wsWqeU4pNd22VNQ7EkjI36bDuLw31wH98WQW4fPjD0+mG7cdCK+Y8D6s9R3zLiQ3LaKu6bD8A==
+jalaali-js@^2.0.1:
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/jalaali-js/-/jalaali-js-2.0.1.tgz#515e422d0287d52e734640e3d467998b4dd56a8d"
+  integrity sha512-qzTmjw6lZ3V4znyNA8ceYoGgFR+CcF+xEfIYZNcK2ZR0mzdMpMZ6iAcdRPvMgxUVdPMh6QLWCANpTcCJow2U+Q==
 
 java-invoke-local@0.0.6:
   version "0.0.6"
@@ -10576,7 +10589,7 @@ js-yaml@^4.1.0, js-yaml@^4.3.2:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.2.2:
+js-yaml@^5.2.2, js-yaml@^5.5.0:
   version "5.5.0"
   resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.5.0.tgz#ec843f09ffb2a54b6758a41eee109a1815d16442"
   integrity sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==
@@ -11199,7 +11212,7 @@ lodash.upperfirst@^4.3.1:
   resolved "https://registry.yarnpkg.com/lodash.upperfirst/-/lodash.upperfirst-4.3.1.tgz#1365edf431480481ef0d1c68957a5ed99d49f7ce"
   integrity sha512-sReKOYJIJf74dhJONhU4e0/shzi1trVbSWDOhKYE5XV2O+H7Sb2Dihwuc7xWxVl+DgFPyTqIN3zMfT9cq5iWDg==
 
-lodash@^4.17.20, lodash@^4.17.21, lodash@^4.17.5:
+lodash@^4.17.20, lodash@^4.17.21, lodash@^4.17.5, lodash@^4.18.1:
   version "4.18.1"
   resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
   integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
@@ -12114,10 +12127,10 @@ module-alias@^2.2.3:
   resolved "https://registry.yarnpkg.com/module-alias/-/module-alias-2.3.5.tgz#bf4bf6227937bec9e8eda245dfd59d4a8e29ec84"
   integrity sha512-hbei6S1tXkg/P+ZJTyUqqL66LOeg/40WGcZYPFzIeBltTCRm+O4IZ/KRtR9hGanXaJxuvPj9q9ldl/cmbV6Osw==
 
-moment-timezone@^0.5.43, moment-timezone@^0.5.47:
-  version "0.5.48"
-  resolved "https://registry.yarnpkg.com/moment-timezone/-/moment-timezone-0.5.48.tgz#111727bb274734a518ae154b5ca589283f058967"
-  integrity sha512-f22b8LV1gbTO2ms2j2z13MuPogNoh5UzxL3nzNAYKGraILnbGc9NEE6dyiiiLv46DGRb8A4kg8UKWLjPthxBHw==
+moment-timezone@^0.6.6:
+  version "0.6.6"
+  resolved "https://registry.yarnpkg.com/moment-timezone/-/moment-timezone-0.6.6.tgz#a2f6fe85002ef199645f96b1e94842897158bf8a"
+  integrity sha512-LF5AAYsMduXFW2ungr/D9JqNq9ykZyhWgYG6wFtdGZW5ZlBDTBgTUFqW8EC7Fa+Dvs3IMZxlWkSR09sW2D/+0w==
   dependencies:
     moment "^2.29.4"
 
