@@ -332,18 +332,18 @@
     tslib "^2.6.2"
 
 "@aws-sdk/client-sesv2@^3.1064.0":
-  version "3.1161.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1161.0.tgz#9f0cb67955b988953163d06feafa4629b2d66956"
-  integrity sha512-UIaU6OixjkY44nKaJZA2f41vnjj3pk9HbadZTWK2ZoVE81lzX2e+vWpOWWgJCfRxymm9GEiRMtEN/5rfcvDJYQ==
+  version "3.1181.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1181.0.tgz#da8dc20ce4fe9785a6b3ac9c3b097c767d74b483"
+  integrity sha512-sLaqGKPURDOrTIsW3z7oyjodG7gPIqWgBOP+lqKSRrVCLra3AfAS2LvOmOL7ga++HkbicylijFKNn+v7jBbQBg==
   dependencies:
-    "@aws-sdk/core" "^3.979.1"
-    "@aws-sdk/credential-provider-node" "^3.972.92"
-    "@aws-sdk/signature-v4-multi-region" "^3.996.51"
-    "@aws-sdk/types" "^3.975.0"
-    "@smithy/core" "^3.38.0"
-    "@smithy/fetch-http-handler" "^5.8.0"
-    "@smithy/node-http-handler" "^4.14.0"
-    "@smithy/types" "^4.19.0"
+    "@aws-sdk/core" "^3.981.2"
+    "@aws-sdk/credential-provider-node" "^3.972.99"
+    "@aws-sdk/signature-v4-multi-region" "^3.996.52"
+    "@aws-sdk/types" "^3.975.1"
+    "@smithy/core" "^3.41.1"
+    "@smithy/fetch-http-handler" "^5.8.1"
+    "@smithy/node-http-handler" "^4.14.2"
+    "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
 "@aws-sdk/core@^3.974.19", "@aws-sdk/core@^3.979.1", "@aws-sdk/core@^3.981.2":
