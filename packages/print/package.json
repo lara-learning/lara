@@ -16,7 +16,7 @@
     "@lara/api": "^1.0.0",
     "@lara/components": "^1.0.0",
     "@sparticuz/chromium": "149.0.0",
-    "adm-zip": "^0.5.17",
+    "adm-zip": "^0.6.1",
     "puppeteer-core": "25.19.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
