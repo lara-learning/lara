@@ -300,18 +300,18 @@
     "@smithy/types" "^4.14.3"
     tslib "^2.6.2"
 
-"@aws-sdk/client-lambda@^3.1069.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
-  version "3.1161.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1161.0.tgz#aa320eaa85f795ee25f406de7af8e3ed18be86c7"
-  integrity sha512-kEz+hGRtgH37TsAzRgW5Gct0XSmfmoCiSTbA68jWjTMHu5ijyu5D1Dl/MvQQBMnQqr1mdGQ3nq11EJHD5n+xuQ==
+"@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
+  version "3.1184.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1184.0.tgz#7bb51f0250ad431cf26db3da5dabaca03c20567e"
+  integrity sha512-8MM+wsVnBK8FMaITamCTQPXOtCFsLcX9aX7vlleeeZfSWGQCLgbVx4a1NYz8VraeilTgi+M0WNWT6puawOkTZQ==
   dependencies:
-    "@aws-sdk/core" "^3.979.1"
-    "@aws-sdk/credential-provider-node" "^3.972.92"
-    "@aws-sdk/types" "^3.975.0"
-    "@smithy/core" "^3.38.0"
-    "@smithy/fetch-http-handler" "^5.8.0"
-    "@smithy/node-http-handler" "^4.14.0"
-    "@smithy/types" "^4.19.0"
+    "@aws-sdk/core" "^3.981.2"
+    "@aws-sdk/credential-provider-node" "^3.972.100"
+    "@aws-sdk/types" "^3.975.1"
+    "@smithy/core" "^3.41.1"
+    "@smithy/fetch-http-handler" "^5.8.1"
+    "@smithy/node-http-handler" "^4.14.2"
+    "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
 "@aws-sdk/client-s3@3.1181.0", "@aws-sdk/client-s3@^3.1064.0", "@aws-sdk/client-s3@^3.53.1", "@aws-sdk/client-s3@^3.975.0":
@@ -481,7 +481,7 @@
     "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.53", "@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.972.99":
+"@aws-sdk/credential-provider-node@^3.972.100", "@aws-sdk/credential-provider-node@^3.972.53", "@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.972.99":
   version "3.972.100"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.972.100.tgz#e32fc54aec7d7620df6ba78569c2dc1553af9120"
   integrity sha512-7VCE4tJSre4xuC1M77AleZv0MPwQh/KfvozgYEbfqKAbfMhUYATRv011NZgqVn4Mf+4NeVZJ0NC3Ci8OagwHrg==
@@ -706,16 +706,6 @@
     tslib "^2.6.2"
 
 "@aws-sdk/signature-v4-multi-region@^3.996.33", "@aws-sdk/signature-v4-multi-region@^3.996.51", "@aws-sdk/signature-v4-multi-region@^3.996.52":
-  version "3.996.52"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/signature-v4-multi-region/-/signature-v4-multi-region-3.996.52.tgz#c64da9de33fbb87c8e6d2e42bdcff6949f4d63b4"
-  integrity sha512-6W6SjGc8OXUhMzNxU1X922ghD+PP1XvzmCk5Scui0jaYsLezycMYR1RaLp5xTIOUrhTXyb4DnAbPr3fBgmdnzg==
-  dependencies:
-    "@aws-sdk/types" "^3.975.1"
-    "@smithy/signature-v4" "^5.7.5"
-    "@smithy/types" "^4.20.0"
-    tslib "^2.6.2"
-
-"@aws-sdk/signature-v4-multi-region@^3.996.52":
   version "3.996.52"
   resolved "https://registry.yarnpkg.com/@aws-sdk/signature-v4-multi-region/-/signature-v4-multi-region-3.996.52.tgz#c64da9de33fbb87c8e6d2e42bdcff6949f4d63b4"
   integrity sha512-6W6SjGc8OXUhMzNxU1X922ghD+PP1XvzmCk5Scui0jaYsLezycMYR1RaLp5xTIOUrhTXyb4DnAbPr3fBgmdnzg==
@@ -2225,10 +2215,10 @@
     "@hapi/validate" "^2.0.1"
     "@hapi/wreck" "^18.0.1"
 
-"@hapi/hapi@^21.3.10", "@hapi/hapi@^21.4.9":
-  version "21.4.12"
-  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.12.tgz#235dac7cc887f4f394f8e7a55f62019f4c3e2995"
-  integrity sha512-TT6ERrp5qv/pN3ubNILjI1/MZfXQMUum2IVWH2hHR23LHj1We5gsI8WFavfaNRax+T8W2qSUkri9l7FA72/Xdw==
+"@hapi/hapi@^21.3.10", "@hapi/hapi@^21.4.13":
+  version "21.4.14"
+  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.14.tgz#1cbbbe9990a6d7181cc328c10996487fa481f464"
+  integrity sha512-WgyH9PJZwjcliYEton3ci6/8poAk54v1gW5sPKkDAlp8/EXo+lisaKw0V8XreZG7PbhfdRSh+eCqIjsEpWi5aQ==
   dependencies:
     "@hapi/accept" "^6.0.3"
     "@hapi/ammo" "^6.0.2"
@@ -2243,8 +2233,8 @@
     "@hapi/podium" "^5.0.2"
     "@hapi/shot" "^6.0.3"
     "@hapi/somever" "^4.1.1"
-    "@hapi/statehood" "^8.2.1"
-    "@hapi/subtext" "^8.1.5"
+    "@hapi/statehood" "^8.2.3"
+    "@hapi/subtext" "^8.1.6"
     "@hapi/teamwork" "^6.0.1"
     "@hapi/topo" "^6.0.2"
     "@hapi/validate" "^2.0.1"
@@ -2326,10 +2316,10 @@
     "@hapi/bounce" "^3.0.1"
     "@hapi/hoek" "^11.0.2"
 
-"@hapi/statehood@^8.2.1":
-  version "8.2.1"
-  resolved "https://registry.yarnpkg.com/@hapi/statehood/-/statehood-8.2.1.tgz#4435f11f78873f07aa7422a95386ae9802a914e1"
-  integrity sha512-xf72TG/QINW26jUu+uL5H+crE1o8GplIgfPWwPZhnAGJzetIVAQEQYvzq+C0aEVHg5/lMMtQ+L9UryuSa5Yjkg==
+"@hapi/statehood@^8.2.3":
+  version "8.2.3"
+  resolved "https://registry.yarnpkg.com/@hapi/statehood/-/statehood-8.2.3.tgz#111b204a92a7f24957a83b933752c13aff21e020"
+  integrity sha512-vJ0QxwN6lPwvQEbSh4dVvh8AKdhDWqZtCUdulYSyP8kVi4m7f3keeCLPxaq5SFvO+znUbafYgifLjozAnceX1w==
   dependencies:
     "@hapi/boom" "^10.0.1"
     "@hapi/bounce" "^3.0.1"
@@ -2339,10 +2329,10 @@
     "@hapi/iron" "^7.0.1"
     "@hapi/validate" "^2.0.1"
 
-"@hapi/subtext@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.5.tgz#2491d6874c50b3bd5ce505c128fb752fe971b711"
-  integrity sha512-VSoL75dYqMfs2URprWPu9RXdL/+c5pZ5L0siSa3ZKg0VQKGQn2Yncd05Jl/154VvVYO/ymrOW3TR/a9psp1+kA==
+"@hapi/subtext@^8.1.6":
+  version "8.1.6"
+  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.6.tgz#d05b396adcacd5fbea9114efc2cbdae700a5eaed"
+  integrity sha512-ABkBx4/6BLv17VMtTijk2WqpioyM2gfJwxia4rucjPIMnk1x+GzREOL6HdlFPCNO62p7x03bDgrkLJytCAd6wQ==
   dependencies:
     "@hapi/boom" "^10.0.1"
     "@hapi/bourne" "^3.0.0"
@@ -6985,6 +6975,11 @@ cron-parser@^4.2.0:
   dependencies:
     luxon "^3.2.1"
 
+croner@^11.0.1:
+  version "11.0.1"
+  resolved "https://registry.yarnpkg.com/croner/-/croner-11.0.1.tgz#e7ff1eb914d84e828eced98df163cd2f69331fb4"
+  integrity sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==
+
 cross-inspect@1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/cross-inspect/-/cross-inspect-1.0.1.tgz#15f6f65e4ca963cf4cc1a2b5fef18f6ca328712b"
@@ -10605,7 +10600,7 @@ jmespath@0.16.0:
   resolved "https://registry.yarnpkg.com/jmespath/-/jmespath-0.16.0.tgz#b15b0a85dfd4d930d43e69ed605943c802785076"
   integrity sha512-9FzQjJ7MATs1tSpnco1K6ayiYE3figslrXA72G2HQ/n76RzvYlofyi5QM+iX4YRs/pu3yzxlVQSST23+dMDknw==
 
-jose@^5.7.0:
+jose@^5.10.0, jose@^5.7.0:
   version "5.10.0"
   resolved "https://registry.yarnpkg.com/jose/-/jose-5.10.0.tgz#c37346a099d6467c401351a9a0c2161e0f52c4be"
   integrity sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg==
@@ -10809,7 +10804,7 @@ jsonwebtoken@^9.0.2:
     object.assign "^4.1.4"
     object.values "^1.1.6"
 
-jszip@^3.10.1:
+jszip@^3.10.1, jszip@^3.10.2:
   version "3.10.2"
   resolved "https://registry.yarnpkg.com/jszip/-/jszip-3.10.2.tgz#9fee8cfaaffb601f6c8796ecc522e4f81cbe88bf"
   integrity sha512-3l+rb15IOWtUhU0H5MFqES/T6Kh7abYwjosBey/vD6hDt8zoEffkSC5Ws5SGtgVw3gBx2NEbhTeSW1+kWkpyTQ==
@@ -14457,35 +14452,34 @@ serverless-offline@^13.0.0:
     ws "^8.18.0"
 
 serverless-offline@^14.7.2:
-  version "14.8.4"
-  resolved "https://registry.yarnpkg.com/serverless-offline/-/serverless-offline-14.8.4.tgz#e94b4808ac58cfd3937489555070258332a805c6"
-  integrity sha512-XREUPbeH12Bz2znU5zbn3CHtrj9GZYYrr2D+hVqRd9pvzNkgYjs7KTrh7CDfPV6ltm5H/CLYTOfV5za/LyCKhQ==
+  version "14.8.5"
+  resolved "https://registry.yarnpkg.com/serverless-offline/-/serverless-offline-14.8.5.tgz#d16ba2ad12ec5773eaef39a189e978e428e1f4a0"
+  integrity sha512-20TD6ccW2L+QHAW0VRVYYN+1GEMeVHDzuIqzImDVQRzcP1ZUeu9lyu2UJObA11+8CdcGcf55RrFcgKi3874BqQ==
   dependencies:
-    "@aws-sdk/client-lambda" "^3.1069.0"
+    "@aws-sdk/client-lambda" "^3.1152.0"
     "@hapi/boom" "^10.0.1"
     "@hapi/h2o2" "^10.0.4"
-    "@hapi/hapi" "^21.4.9"
+    "@hapi/hapi" "^21.4.13"
     array-unflat-js "^0.1.3"
     boxen "^7.1.1"
     chalk "^5.6.2"
+    croner "^11.0.1"
     desm "^1.3.1"
     execa "^8.0.1"
     is-wsl "^3.1.1"
     java-invoke-local "0.0.6"
-    jose "^5.7.0"
+    jose "^5.10.0"
     js-string-escape "^1.0.1"
     jsonpath-plus "^10.4.0"
     jsonschema "^1.5.0"
-    jszip "^3.10.1"
+    jszip "^3.10.2"
     luxon "^3.7.2"
     nock "^13.5.6"
-    node-fetch "^3.3.2"
-    node-schedule "^2.1.1"
     p-memoize "^7.1.1"
     tree-kill "^1.2.2"
-    tsx "^4.22.4"
-    velocityjs "^2.1.6"
-    ws "^8.21.0"
+    tsx "4.23.14"
+    velocityjs "^2.1.7"
+    ws "^8.22.0"
 
 serverless-s3-local@^0.8.5:
   version "0.8.5"
@@ -15675,7 +15669,16 @@ tsscmp@1.0.6:
   resolved "https://registry.yarnpkg.com/tsscmp/-/tsscmp-1.0.6.tgz#85b99583ac3589ec4bfef825b5000aa911d605eb"
   integrity sha512-LxhtAkPDTkVCMQjt2h6eBVY28KCjikZqZfMcC15YBeNjkgUpdCfBu5HoiOTDu86v6smE8yOjyEktJ8hlbANHQA==
 
-tsx@^4.20.3, tsx@^4.22.4:
+tsx@4.23.14:
+  version "4.23.14"
+  resolved "https://registry.yarnpkg.com/tsx/-/tsx-4.23.14.tgz#32995a4e042d95e3d21c81c787e403061f028ade"
+  integrity sha512-yFwMnbAsUFz/T3kR8P2ENc/DDUaYd9tKg4oVYo0lhkX0LlK4UuqYAO6mpQ2y6lmcyip1uPJ34C2kPACopDwG4w==
+  dependencies:
+    esbuild "~0.28.0"
+  optionalDependencies:
+    fsevents "~2.3.3"
+
+tsx@^4.20.3:
   version "4.23.15"
   resolved "https://registry.yarnpkg.com/tsx/-/tsx-4.23.15.tgz#f53901695685ad567fed0f08532f7782e631c251"
   integrity sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==
@@ -16158,7 +16161,7 @@ vary@^1, vary@^1.1.2, vary@~1.1.2:
   resolved "https://registry.yarnpkg.com/vary/-/vary-1.1.2.tgz#2299f02c6ded30d4a5961b0b9f74524a18f634fc"
   integrity sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==
 
-velocityjs@^2.0.6, velocityjs@^2.1.6:
+velocityjs@^2.0.6, velocityjs@^2.1.7:
   version "2.1.7"
   resolved "https://registry.yarnpkg.com/velocityjs/-/velocityjs-2.1.7.tgz#9d17341445128e747a6d564f2288b181d64387b0"
   integrity sha512-IGvvHWzM2VJbel+RIlZv3lnNCiasoOtBvLeK3gaWfXm3ynbWpth7blyNLvDuj+sMR/NiTA4jmNzYJqQ8dT1EqA==
@@ -16554,10 +16557,10 @@ write-file-atomic@^7.0.1:
   dependencies:
     signal-exit "^4.0.1"
 
-ws@^8.18.0, ws@^8.21.0, ws@^8.21.3:
-  version "8.22.1"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.22.1.tgz#60d427870e8272ddb10c7fc5cdf00a70eaec369e"
-  integrity sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g==
+ws@^8.18.0, ws@^8.21.0, ws@^8.21.3, ws@^8.22.0:
+  version "8.23.1"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.1.tgz#7e32c1948f0a77872fa2fd0580970683986b5fdc"
+  integrity sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==
 
 wsl-utils@^0.1.0:
   version "0.1.0"
