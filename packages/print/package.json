@@ -24,7 +24,7 @@
     "styled-components": "^6.1.19"
   },
   "devDependencies": {
-    "@types/adm-zip": "^0.5.8",
+    "@types/adm-zip": "^0.6.0",
     "@types/aws-lambda": "^8.10.161"
   }
 }
