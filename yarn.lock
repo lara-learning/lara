@@ -274,14 +274,14 @@
     "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-s3@3.1181.0", "@aws-sdk/client-s3@^3.1064.0", "@aws-sdk/client-s3@^3.53.1", "@aws-sdk/client-s3@^3.975.0":
-  version "3.1181.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1181.0.tgz#ccdbb0e36a96c138cd07a0c70bec810c1e49b5ce"
-  integrity sha512-otQi/BLgF+hG9wZk9A+Q7pjAs1Di8SiqL+Epnbg5vZa17iVLe4SafM/iabRXwQZPVxLQcNNkuW7KzvMPbJtzOQ==
+"@aws-sdk/client-s3@3.1183.0", "@aws-sdk/client-s3@^3.1064.0", "@aws-sdk/client-s3@^3.53.1", "@aws-sdk/client-s3@^3.975.0":
+  version "3.1183.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1183.0.tgz#d78be3f0757477a28dd3e273256df1ecfd5d6f34"
+  integrity sha512-xKt74HAAMmqsQxLZVkQTwH55+ctLWsrpoKp05SPM2ZEBK5s3splXrUUQlwBpM+KMlxk1JktPdMy3e4N2rGz49A==
   dependencies:
     "@aws-sdk/checksums" "^3.1002.7"
     "@aws-sdk/core" "^3.981.2"
-    "@aws-sdk/credential-provider-node" "^3.972.99"
+    "@aws-sdk/credential-provider-node" "^3.972.100"
     "@aws-sdk/middleware-sdk-s3" "^3.972.92"
     "@aws-sdk/signature-v4-multi-region" "^3.996.52"
     "@aws-sdk/types" "^3.975.1"
