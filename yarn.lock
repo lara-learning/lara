@@ -728,10 +728,10 @@
   resolved "https://registry.yarnpkg.com/@azure/msal-common/-/msal-common-15.17.0.tgz#ae3c03378c852642b1c9a303380e945c2b897f02"
   integrity sha512-VQ5/gTLFADkwue+FohVuCqlzFPUq4xSrX8jeZe+iwZuY6moliNC8xt86qPVNYdtbQfELDf2Nu6LI+demFPHGgw==
 
-"@azure/msal-react@^3.0.17":
-  version "3.0.29"
-  resolved "https://registry.yarnpkg.com/@azure/msal-react/-/msal-react-3.0.29.tgz#0a93cedf1e75b4b55102a1465277272b0c0f00a5"
-  integrity sha512-RpFfq3aIpmKajcshbaJH7Q/1CesxQRAeKorMv+uMpDw98jvi+/L0RJkNnTRmeXrV3aM34kj2LFWBQrQ9DOXs1Q==
+"@azure/msal-react@^5.8.3":
+  version "5.8.3"
+  resolved "https://registry.yarnpkg.com/@azure/msal-react/-/msal-react-5.8.3.tgz#50a0e31c2d3caaebc80d029a1ae28a71e03d68ce"
+  integrity sha512-qaq6e7k004bm3p2t8PQmAQXNMDmkbhN50iaeBAfY9pye0OubUn97K/AhX2MPLBUu8gnlSCnFRMy3LyO41hMswQ==
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.27.1", "@babel/code-frame@^7.29.7":
   version "7.29.7"
