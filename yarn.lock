@@ -201,10 +201,10 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-dynamodb@3.1183.0", "@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.474.0":
-  version "3.1183.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1183.0.tgz#648591fcfbe4ecee29dccfb05ad18137e2441f4f"
-  integrity sha512-2EhJiJpTwyF3oe9p/JfD1fL4JcPuVCvdxFyQwMmxKPxsErhw/BVZ5XZzJFpqBdJA4vWEofMqwWkTSEgWqKlP9Q==
+"@aws-sdk/client-dynamodb@3.1184.0", "@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.474.0":
+  version "3.1184.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1184.0.tgz#b2ad999aa31e474f3f4e119759ea8e3ff15215c1"
+  integrity sha512-Yc/gc250dmkEVrAzlNrt7TBuL7zPG99KWUBMs1ynq4F8OMI2dlSsuDA5gFL+M4WcYCr+mcVana5H16Li0uFbZQ==
   dependencies:
     "@aws-sdk/core" "^3.981.2"
     "@aws-sdk/credential-provider-node" "^3.972.100"
