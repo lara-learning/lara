@@ -278,9 +278,9 @@
     tslib "^2.6.2"
 
 "@aws-sdk/client-sesv2@^3.1064.0":
-  version "3.1183.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1183.0.tgz#66d71c982ef4aa1f60ad1cce54c710cb0adf69d3"
-  integrity sha512-ytUa5HMIlD+vr+k27ZEVx/na4f0SGvWZpiEB9bJQeSqPmC4exL5rsVtgQZUd0hPrpOIB5zgRPmOtsnVvOv+GUQ==
+  version "3.1184.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1184.0.tgz#cb24f6f156eacd37cdb753362560c1eb2a361cbd"
+  integrity sha512-hjfoCrJzt7x/uN6DumQ+sqpa+3Wdjpz/L2D4EbNn1JBKMAnkBjd3H92THpkiJBDx+goGByGLtIDABbseLdjfdA==
   dependencies:
     "@aws-sdk/core" "^3.981.2"
     "@aws-sdk/credential-provider-node" "^3.972.100"
