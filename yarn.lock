@@ -556,10 +556,10 @@
     mnemonist "0.38.3"
     tslib "^2.6.2"
 
-"@aws-sdk/lib-dynamodb@3.1183.0", "@aws-sdk/lib-dynamodb@^3.1064.0", "@aws-sdk/lib-dynamodb@^3.474.0":
-  version "3.1183.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/lib-dynamodb/-/lib-dynamodb-3.1183.0.tgz#be5e36fca7d6d129302f85c105001e2ddbda56a6"
-  integrity sha512-CLpr650fe4Z9au9OAG+WTNWiRPdQVw88Luxo/MNKGDiJQAHErVh49hcYFpU1FDa1rsUPJl5mIsg+kZZpZ6OLfw==
+"@aws-sdk/lib-dynamodb@3.1184.0", "@aws-sdk/lib-dynamodb@^3.1064.0", "@aws-sdk/lib-dynamodb@^3.474.0":
+  version "3.1184.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/lib-dynamodb/-/lib-dynamodb-3.1184.0.tgz#fe0505573615c23a098d5ff177658bdf6d59c8e6"
+  integrity sha512-paH6vYQeS6ctVUpfQJW92tM44X8Lylj8f0fp/ihe5M1GRkJM3sMTHezVFT2O4iertAc1pSbqMl+rpxFmKBM0aQ==
   dependencies:
     "@aws-sdk/core" "^3.981.2"
     "@aws-sdk/util-dynamodb" "^3.996.9"
