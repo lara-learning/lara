@@ -441,7 +441,7 @@
     "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.100", "@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.972.99":
+"@aws-sdk/credential-provider-node@^3.972.100", "@aws-sdk/credential-provider-node@^3.972.92":
   version "3.972.100"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.972.100.tgz#e32fc54aec7d7620df6ba78569c2dc1553af9120"
   integrity sha512-7VCE4tJSre4xuC1M77AleZv0MPwQh/KfvozgYEbfqKAbfMhUYATRv011NZgqVn4Mf+4NeVZJ0NC3Ci8OagwHrg==
@@ -8551,14 +8551,13 @@ fragment-cache@^0.2.1:
   dependencies:
     map-cache "^0.2.2"
 
-framer-motion@^12.23.12:
-  version "12.43.0"
-  resolved "https://registry.yarnpkg.com/framer-motion/-/framer-motion-12.43.0.tgz#f7f7f0cf792959ca6a0a7ccd2d55269e68061bc4"
-  integrity sha512-1eaL3RvR/kAlbG7UYcpMptEyzPoENO0c6w7ZnB3/hh2vSAz/6uGAFn6fdoqTBguNstf3MsFhJHsD/0DHiclG+g==
+framer-motion@^15.0.0:
+  version "15.0.0"
+  resolved "https://registry.yarnpkg.com/framer-motion/-/framer-motion-15.0.0.tgz#c88760036e2b777c672389a39f2d5bce4cf019cb"
+  integrity sha512-dzdbePBCNuwYnEPreWvdLFQyVlKG23LVfJYVza4WV5OwTYJohPa2DxXHbyyhkl2Pfm6obNTDAzhVHndgSLikwg==
   dependencies:
-    motion-dom "^12.43.0"
-    motion-utils "^12.39.0"
-    tslib "^2.4.0"
+    motion-dom "15.0.0"
+    motion-utils "15.0.0"
 
 fresh@^2.0.0:
   version "2.0.0"
@@ -12116,17 +12115,17 @@ moment@^2.15.2, moment@^2.29.4:
   resolved "https://registry.yarnpkg.com/moment/-/moment-2.31.0.tgz#6e19184e8005a9dfc61c9351263d4d6ea2ace7aa"
   integrity sha512-0acOTfMiWOheYS4eoWb80yYMb/JLvVv9SHbs2PehaDzfUG0Bw855SKyk0IKTnPGa5+U2bmi3W68l1+sGLX/pvw==
 
-motion-dom@^12.43.0:
-  version "12.43.0"
-  resolved "https://registry.yarnpkg.com/motion-dom/-/motion-dom-12.43.0.tgz#65f618a520c4eacf49b6b1bbd023abceff8fb5dd"
-  integrity sha512-azKON4d9S65PEoFUiQTMTgPheEmzf2QngdRc50AKfJp9Q9mmcBVw22c8eMq9k8kxOFHdL7+WZY7N/5F/lwiDag==
+motion-dom@15.0.0:
+  version "15.0.0"
+  resolved "https://registry.yarnpkg.com/motion-dom/-/motion-dom-15.0.0.tgz#461ff1c272210ebe3af9ff8280a709fb376a4c4e"
+  integrity sha512-b9ATxRrlwkEKOO3rKLffmY/k10OSQmvbxOdE3ghD97Ln7e8XieubByF4Iq3t8V1l+YADwlVHDbayo+xAk4DEdQ==
   dependencies:
-    motion-utils "^12.39.0"
+    motion-utils "15.0.0"
 
-motion-utils@^12.39.0:
-  version "12.39.0"
-  resolved "https://registry.yarnpkg.com/motion-utils/-/motion-utils-12.39.0.tgz#e1c66f0e912999804bc5e69b4630c3bc794ef29f"
-  integrity sha512-8nadJAJjTtqRkmRF36FoJTrywK9nnFmnPwnSMyxaOCU7GDjN9RTMJIxx9De8ErM+vpPhMccr/6fo5WciyQLnMQ==
+motion-utils@15.0.0:
+  version "15.0.0"
+  resolved "https://registry.yarnpkg.com/motion-utils/-/motion-utils-15.0.0.tgz#6268964f69f3764e30f0a3323874c8279b77a2ef"
+  integrity sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==
 
 ms@2.0.0:
   version "2.0.0"
