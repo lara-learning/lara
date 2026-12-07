@@ -246,21 +246,7 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-lambda@3.1183.0":
-  version "3.1183.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1183.0.tgz#93d0ba45a3b699cd5c5115f9963f78fc2a8d2825"
-  integrity sha512-CfVDCn3ck9QjT++NRm+u4L3ZUlqlcCTH5tBGmHlhSqkq7w0MoYKllJYSiavrVHRWHN86/N6my0UEF//4h8hEAg==
-  dependencies:
-    "@aws-sdk/core" "^3.981.2"
-    "@aws-sdk/credential-provider-node" "^3.972.100"
-    "@aws-sdk/types" "^3.975.1"
-    "@smithy/core" "^3.41.1"
-    "@smithy/fetch-http-handler" "^5.8.1"
-    "@smithy/node-http-handler" "^4.14.2"
-    "@smithy/types" "^4.20.0"
-    tslib "^2.6.2"
-
-"@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
+"@aws-sdk/client-lambda@3.1184.0", "@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
   version "3.1184.0"
   resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1184.0.tgz#7bb51f0250ad431cf26db3da5dabaca03c20567e"
   integrity sha512-8MM+wsVnBK8FMaITamCTQPXOtCFsLcX9aX7vlleeeZfSWGQCLgbVx4a1NYz8VraeilTgi+M0WNWT6puawOkTZQ==
@@ -441,7 +427,7 @@
     "@smithy/types" "^4.20.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.100", "@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.972.99":
+"@aws-sdk/credential-provider-node@^3.972.100", "@aws-sdk/credential-provider-node@^3.972.92":
   version "3.972.100"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.972.100.tgz#e32fc54aec7d7620df6ba78569c2dc1553af9120"
   integrity sha512-7VCE4tJSre4xuC1M77AleZv0MPwQh/KfvozgYEbfqKAbfMhUYATRv011NZgqVn4Mf+4NeVZJ0NC3Ci8OagwHrg==
