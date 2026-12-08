@@ -55,9 +55,16 @@ export const traineeTraineeResolver: GqlResolvers<TraineeContext> = {
     suggestions: async (_parent, _args, { currentUser }) => {
       const textCountsWithTime = {} as Record<string, { count: number; duration: number; text: string }>
 
-      function convertToHours(minutes: number) {
+      function convertToTimeString(minutes: number): string {
         const hours = Math.floor(minutes / 60)
-        return hours
+        const restMinutes = minutes % 60
+
+        if (restMinutes === 0) {
+          return hours.toString()
+        }
+
+        const paddedMinutes = restMinutes.toString().padStart(2, '0')
+        return `${hours}:${paddedMinutes}`
       }
 
       const reports = await reportsWithinApprenticeship(currentUser)
@@ -65,13 +72,17 @@ export const traineeTraineeResolver: GqlResolvers<TraineeContext> = {
       reports.forEach((report) => {
         report.days.forEach((day) => {
           day.entries.forEach((entry) => {
-            const { text, time } = entry
+            const { text, time, text_split, time_split } = entry
 
-            if (!textCountsWithTime[text]) {
-              textCountsWithTime[text] = { count: 0, duration: time, text: text }
+            if (!textCountsWithTime[text ? text : text_split!]) {
+              textCountsWithTime[text ? text : text_split!] = {
+                count: 0,
+                duration: time ? time : time_split!,
+                text: text ? text : text_split!,
+              }
             }
-            textCountsWithTime[text].count += 1
-            textCountsWithTime[text].duration = time
+            textCountsWithTime[text ? text : text_split!].count += 1
+            textCountsWithTime[text ? text : text_split!].duration = time ? time : time_split!
           })
         })
       })
@@ -91,10 +102,10 @@ export const traineeTraineeResolver: GqlResolvers<TraineeContext> = {
       const frequentTexts = getFrequentTexts()
 
       const sugg = Object.entries(frequentTexts).map(([text, data]) => {
-        const duration = convertToHours(data.duration)
+        const durationString = convertToTimeString(data.duration)
         return {
           text,
-          time: duration.toString(),
+          time: durationString,
         }
       })
 

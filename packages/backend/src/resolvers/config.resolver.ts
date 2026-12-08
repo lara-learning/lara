@@ -3,14 +3,14 @@ import { AuthenticatedContext, GqlLaraConfig, GqlResolvers } from '@lara/api'
 import { companies } from '../repositories/company.repo'
 
 export const LaraConfig: GqlLaraConfig = {
-  minWorkDayMinutes: 180,
-  maxWorkDayMinutes: 840,
+  minWorkDayMinutes: 480,
+  maxWorkDayMinutes: 480,
   expectedWorkDayMinutes: 480,
 
-  minEducationDayMinutes: 0,
-  maxEducationDayMinutes: 840,
+  minEducationDayMinutes: 480,
+  maxEducationDayMinutes: 480,
 
-  maxEntryMinutes: 600,
+  maxEntryMinutes: 480,
 
   maxPeriodYearsCount: 5,
 

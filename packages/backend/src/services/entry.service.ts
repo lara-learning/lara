@@ -75,16 +75,25 @@ export const validateEntryUpdate = (report: Report, day: Day, newEntry: Entry, l
   }
 
   // calculate the time without the entry that is updated
-  const minutes = dayMinutes({
-    ...day,
-    entries: day.entries.filter((d) => d.id !== newEntry.id),
-  })
+  const minutes = dayMinutes(
+    {
+      ...day,
+      entries: day.entries.filter((d) => d.id !== newEntry.id),
+    },
+    true
+  )
 
-  if (day.status === 'work' && minutes + newEntry.time > LaraConfig.maxWorkDayMinutes) {
+  if (
+    day.status === 'work' &&
+    minutes + (newEntry.time ? newEntry.time : newEntry.time_split!) > LaraConfig.maxWorkDayMinutes
+  ) {
     throw new GraphQLError(t('errors.dayTimeLimit'))
   }
 
-  if (day.status === 'education' && minutes + newEntry.time > LaraConfig.maxEducationDayMinutes) {
+  if (
+    day.status === 'education' &&
+    minutes + (newEntry.time ? newEntry.time : newEntry.time_split!) > LaraConfig.maxEducationDayMinutes
+  ) {
     throw new GraphQLError(t('errors.dayTimeLimit'))
   }
 

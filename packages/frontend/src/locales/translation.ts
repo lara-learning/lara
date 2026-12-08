@@ -10,12 +10,15 @@ export default interface Translation {
   company: string
   companyPick: string
   continue: string
+  create: string
+  delete: string
   save: string
   cancel: string
   edit: string
   done: string
   markDelete: string
   unmarkDelete: string
+  createUser: string
   deactivate: string
   traineeShipYear: string
   claimed: string
@@ -80,6 +83,7 @@ export default interface Translation {
     decline: string
     archived: string
     unarchive: string
+    halfDays: string
     department: {
       title: string
       departmentAddedTitle: string

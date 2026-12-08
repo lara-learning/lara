@@ -10,6 +10,7 @@ export const DUMMY_DATA: EmailPayload = {
     receiverName: 'FirstName',
     trainer: 'TrainerName',
     buttonLink: 'www.lara.exampleCompany.com',
+    theme: 'light',
   },
   translations: {
     hello: 'Hallo',
@@ -19,7 +20,8 @@ export const DUMMY_DATA: EmailPayload = {
       error: 'Fehler bei der pdf Generierung',
       reportExport: 'Dein Lara Export',
       acceptReport: 'Dein Bericht wurde genehmigt',
-      needChanges: 'Bericht zurückgegeben',
+      needChangesNoComment: 'Bericht zurückgegeben',
+      needChangesComment: 'Bericht zurückgegeben',
       deleteYourTrainee: 'Dein Azubi wird bald gelöscht',
       deleteAccount: 'Dein Account wird bald gelöscht',
       deleteUser: 'Ein Benutzer wird bald gelöscht',
@@ -29,7 +31,8 @@ export const DUMMY_DATA: EmailPayload = {
     headline: {
       export: 'Dein Lara-Export!',
       accepted: 'Report genehmigt!',
-      needChanges: 'Änderungen erforderlich!',
+      needChangesNoComment: 'Änderungen erforderlich!',
+      needChangesComment: 'Änderungen erforderlich!',
       deleteTrainee: 'Dein Azubi wird bald gelöscht',
       deleteAccount: 'Dein Account wird bald gelöscht',
       deleteUser: 'Ein Benutzer wird bald gelöscht',
@@ -40,8 +43,9 @@ export const DUMMY_DATA: EmailPayload = {
       error: 'etwas ist schiefgegangen. Bitte wende dich an einen Lara Admin oder Entwickler.',
       success: 'im Anhang findest du deinen Lara-Export. Wir wünschen dir ganz viel Spaß damit.',
       accepted: '{{ trainer }} hat dein Berichtsheft erhalten und genehmigt',
-      needChanges:
-        '{{ trainer }} hat dein Berichtsheft erhalten und es zurückgegeben. Zu dieser Woche gibt es einen Kommentar.',
+      needChangesComment:
+        '{{ trainer }} hat dein Berichtsheft erhalten und es zurückgegeben. Zu dieser Woche gibt es Rückmeldungen.',
+      needChangesNoComment: '{{ trainer }} hat dein Berichtsheft erhalten und es zurückgegeben.',
       deleteTrainee:
         'Dein Auszubildener {{ trainee }} wird in 3 Monaten gelöscht. Sollte dies ein Fehler sein kannst du dich mit deinem Admin in Verbindung setzen, damit er die Löschung abbricht.',
       deleteAccount:
@@ -71,35 +75,39 @@ const requestListener: RequestListener = (_req, res) => {
   switch (url) {
     case '/error':
       res.writeHead(200)
-      res.end(generateEmailTemplate('error', translations))
+      res.end(generateEmailTemplate('error', translations, DUMMY_DATA.userData.theme))
       break
     case '/reportExport':
       res.writeHead(200)
-      res.end(compile(generateEmailTemplate('reportExport', translations))(DUMMY_DATA.userData))
+      res.end(
+        compile(generateEmailTemplate('reportExport', translations, DUMMY_DATA.userData.theme))(DUMMY_DATA.userData)
+      )
       break
     case '/acceptReport':
       res.writeHead(200)
-      res.end(generateEmailTemplate('acceptReport', translations))
+      res.end(
+        compile(generateEmailTemplate('acceptReport', translations, DUMMY_DATA.userData.theme))(DUMMY_DATA.userData)
+      )
       break
     case '/needChanges':
       res.writeHead(200)
-      res.end(generateEmailTemplate('needChanges', translations))
+      res.end(generateEmailTemplate('needChangesNoComment', translations, DUMMY_DATA.userData.theme))
       break
     case '/deleteYourTrainee':
       res.writeHead(200)
-      res.end(generateEmailTemplate('deleteYourTrainee', translations))
+      res.end(generateEmailTemplate('deleteYourTrainee', translations, DUMMY_DATA.userData.theme))
       break
     case '/deleteAccount':
       res.writeHead(200)
-      res.end(generateEmailTemplate('deleteAccount', translations))
+      res.end(generateEmailTemplate('deleteAccount', translations, DUMMY_DATA.userData.theme))
       break
     case '/deleteUser':
       res.writeHead(200)
-      res.end(generateEmailTemplate('deleteUser', translations))
+      res.end(generateEmailTemplate('deleteUser', translations, DUMMY_DATA.userData.theme))
       break
     case '/reportInReview':
       res.writeHead(200)
-      res.end(generateEmailTemplate('reportInReview', translations))
+      res.end(generateEmailTemplate('reportInReview', translations, DUMMY_DATA.userData.theme))
       break
     default:
       res.writeHead(200)

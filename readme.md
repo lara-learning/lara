@@ -11,11 +11,20 @@ Lara is a tool for writing your "Berichtsheft" digitally. In Germany all trainee
 To run the project, ensure the following are installed:
 
 1. Node.js (version 22)
-2. Yarn
-   - Install Yarn globally using
+2. Yarn Yarn is managed via Corepack and the required version is defined in the root `package.json`.
+
+   Enable Corepack once:
+
    ```bash
-   npm install --global yarn
+   corepack enable
    ```
+
+   Verify that the active Yarn version matches the version defined in package.json:
+
+```bash
+  yarn --version
+```
+
 3. Java
    - Install Java using Homebrew
    ```bash
@@ -166,10 +175,6 @@ The following variables can be added to your cloned version of Lara.
   - String containing frontend development url
 - BACKEND_URL
   - String containing backend development url
-- ENABLE_FRONTEND_TUNNEL
-  - Boolean. Tunnel localhost to a publicly available url using ngrok. You may need to temporarily install ngrok to your workspace first as it is not included in the package.json
-- ENABLE_BACKEND_TUNNEL
-  - Boolean. Tunnel localhost to a publicly available url using ngrok. You may need to temporarily install ngrok to your workspace first as it is not included in the package.json
 - ALEXA_SKILL_ID
   - String. Not required
 - ALEXA_SKILL_STAGE
@@ -194,6 +199,23 @@ The following variables can be added to your cloned version of Lara.
   - ID of test trainee on the stating environment for e2e tests. If not provided e2e tests are skipped.
 - TEST_TRAINER_ID
   - ID of test trainer on the staging environment for e2e tests. If not provided e2e tests are skipped.
+- IMAGE_URL
+  - fallback avatar image api URL. e.g. https://api.dicebear.com
+- AVATAR_URL
+  - URL for internal avatar server if it exists. e.g. https://<internal-wiki-domain>/rest/cas/1.0/avatar/server/
+- MICROSOFT_LOGIN_URL
+  - https://login.microsoftonline.com/
+
+The following secrets are set automatically during deployment by the GitHub Action, they're required locally in the .env, but do NOT need to be added as a GitHub secret.
+
+- FRONTEND_URL_WITHOUT_HTTPS
+  - e.g. localhost:8080
+- BACKEND_URL_WITHOUT_HTTPS
+  - e.g. localhost:3000/dev
+- STRIPPED_FRONTEND_URL
+  - URL for frontend without any path, used in serverless.yml cors policy. e.g. https://localhost:8080
+- STRIPPED_BACKEND_URL
+  - URL for backend without any path, used in serverless.yml cors policy. e.g. https://localhost:3000
 
 ### For local Environment variables (add these extra two lines)
 

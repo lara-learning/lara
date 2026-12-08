@@ -12,15 +12,21 @@ const createBase64UrlfromPng = (pngName: string) =>
 const options = {
   keepComments: false,
 }
-const { html: compiledMjmlTemplate } = mjml2html(mjmlTemplate, options)
+const { html: compiledMjmlTemplate } = await mjml2html(mjmlTemplate, options)
 
 const emailHtmlHandlebars = compile(compiledMjmlTemplate)
 
-export const generateEmailTemplate = (type: EmailType, translations: EmailTranslations): string => {
+export const generateEmailTemplate = (
+  type: EmailType,
+  translations: EmailTranslations,
+  theme?: 'dark' | 'light'
+): string => {
   const { headline, message, link } = translations
 
   let emailVariables = {
-    DEFAULTBACKGROUND: createBase64UrlfromPng('background_0.png'),
+    BACKGROUND: theme === 'dark' ? '#050816' : '#FFFFFF',
+    TEXTCOLOR: theme === 'dark' ? '#FFFFFF' : '#000000',
+
     GREETING: `${translations.hello} {{ receiverName }}`,
     HEADLINE: '',
     HEADLINEIMAGE: '',
@@ -43,7 +49,6 @@ export const generateEmailTemplate = (type: EmailType, translations: EmailTransl
     case 'reportExport':
       emailVariables = {
         ...emailVariables,
-        DEFAULTBACKGROUND: createBase64UrlfromPng('background_2.png'),
         HEADLINE: headline.export,
         HEADLINEIMAGE: createBase64UrlfromPng('folder.png'),
         MAINTEXT: message.success,
@@ -59,13 +64,21 @@ export const generateEmailTemplate = (type: EmailType, translations: EmailTransl
         BUTTONTEXT: link.report,
       }
       break
-    case 'needChanges':
+    case 'needChangesComment':
       emailVariables = {
         ...emailVariables,
-        DEFAULTBACKGROUND: createBase64UrlfromPng('background_1.png'),
-        HEADLINE: headline.needChanges,
+        HEADLINE: headline.needChangesComment,
         HEADLINEIMAGE: createBase64UrlfromPng('tablet.png'),
-        MAINTEXT: message.needChanges,
+        MAINTEXT: message.needChangesComment,
+        BUTTONTEXT: link.report,
+      }
+      break
+    case 'needChangesNoComment':
+      emailVariables = {
+        ...emailVariables,
+        HEADLINE: headline.needChangesNoComment,
+        HEADLINEIMAGE: createBase64UrlfromPng('tablet.png'),
+        MAINTEXT: message.needChangesNoComment,
         BUTTONTEXT: link.report,
       }
       break
@@ -99,7 +112,6 @@ export const generateEmailTemplate = (type: EmailType, translations: EmailTransl
     case 'reportInReview':
       emailVariables = {
         ...emailVariables,
-        DEFAULTBACKGROUND: createBase64UrlfromPng('background_2.png'),
         HEADLINE: headline.handOver,
         HEADLINEIMAGE: createBase64UrlfromPng('tablet.png'),
         MAINTEXT: message.handOver,

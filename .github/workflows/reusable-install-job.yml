@@ -6,14 +6,17 @@ name: install
 on:
   workflow_call:
 
+permissions:
+  contents: read
+
 jobs:
   install:
     name: install-job
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v4
         with:
           node-version-file: '.nvmrc'
 

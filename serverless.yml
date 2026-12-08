@@ -8,7 +8,7 @@ provider:
   region: eu-central-1
   stage: dev
   memorySize: 5120
-  runtime: nodejs22.x
+  runtime: nodejs24.x
   lambdaHashingVersion: 20201221
   environment: ${file(dotenv.js)} # takes care of env variables in CI/CD
   timeout: 30
@@ -180,6 +180,7 @@ functions:
     package:
       include:
         - 'packages/print/**'
+        - 'node_modules/@sparticuz/chromium/bin/**'
     jetpack:
       roots:
         - '.'
@@ -199,6 +200,7 @@ functions:
     environment:
       EMAIL_FUNCTION: ${self:custom.config.lambda.email}
       EXPORT_BUCKET: ${self:custom.config.s3.export}
+      AWS_LAMBDA_JS_RUNTIME: nodejs22.x
 
   email:
     handler: packages/email/lib/handler.handler
@@ -404,7 +406,7 @@ resources:
                 Ref: OAC
               S3OriginConfig:
                 OriginAccessIdentity: ''
-          HttpVersion: http2
+          HttpVersion: http2and3
           DefaultRootObject: index.html
           DefaultCacheBehavior:
             AllowedMethods:
@@ -419,6 +421,8 @@ resources:
             ViewerProtocolPolicy: redirect-to-https
             ForwardedValues:
               QueryString: true
+              Headers:
+                - Origin
             ResponseHeadersPolicyId:
               Ref: CustomCorsAndSecurityHeadersPolicy
           Aliases:
@@ -428,7 +432,7 @@ resources:
               - IsProductionOrStaging
               - AcmCertificateArn: ${self:provider.environment.FRONTEND_CERTIFICATE_ARN}
                 SslSupportMethod: sni-only
-                MinimumProtocolVersion: TLSv1.2_2021
+                MinimumProtocolVersion: TLSv1.3_2025
               - Ref: AWS::NoValue
 
     BackendDistribution:
@@ -448,7 +452,7 @@ resources:
                 OriginSSLProtocols:
                   - TLSv1.2
               OriginPath: '/${self:custom.stage}'
-          HttpVersion: http2
+          HttpVersion: http2and3
           DefaultCacheBehavior:
             AllowedMethods:
               - DELETE
@@ -462,6 +466,8 @@ resources:
             ViewerProtocolPolicy: redirect-to-https
             ForwardedValues:
               QueryString: true
+              Headers:
+                - Origin
             ResponseHeadersPolicyId:
               Ref: CustomCorsAndSecurityHeadersPolicy
           Aliases:
@@ -471,7 +477,7 @@ resources:
               - IsProductionOrStaging
               - AcmCertificateArn: ${self:provider.environment.BACKEND_CERTIFICATE_ARN}
                 SslSupportMethod: sni-only
-                MinimumProtocolVersion: TLSv1.2_2021
+                MinimumProtocolVersion: TLSv1.3_2025
               - Ref: AWS::NoValue
 
     FrontendAliasRecord:
@@ -588,7 +594,8 @@ resources:
                 - PATCH
             AccessControlAllowOrigins:
               Items:
-                - '*'
+                - ${env:STRIPPED_FRONTEND_URL}
+                - ${env:STRIPPED_BACKEND_URL}
             AccessControlExposeHeaders:
               Items: []
             OriginOverride: false
@@ -609,6 +616,9 @@ resources:
               Protection: true
               ModeBlock: true
               Override: false
+            ContentSecurityPolicy:
+              ContentSecurityPolicy: default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' ${env:IMAGE_URL} ${env:AVATAR_URL} https://${self:custom.config.s3.avatar}.s3.${self:provider.region}.amazonaws.com data:; connect-src 'self' ${env:STRIPPED_FRONTEND_URL} ${env:STRIPPED_BACKEND_URL} ${env:MICROSOFT_LOGIN_URL};
+              Override: true
           CustomHeadersConfig:
             Items:
               - Header: Cache-Control

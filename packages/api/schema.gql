@@ -46,6 +46,7 @@ type Day implements CommentableInterface {
   entries: [Entry!]!
   id: ID!
   status: DayStatusEnum
+  status_split: DayStatusEnum
 }
 
 enum DayStatusEnum {
@@ -87,13 +88,17 @@ type Entry implements CommentableInterface {
   createdAt: String!
   id: ID!
   orderId: Int!
-  text: String!
-  time: Int!
+  text: String
+  time: Int
+  text_split: String
+  time_split: Int
 }
 
 input EntryInput {
-  text: String!
-  time: Int!
+  text: String
+  time: Int
+  text_split: String
+  time_split: Int
 }
 
 type OAuthPayload {
@@ -200,6 +205,11 @@ type Mutation {
   unclaimTrainee(id: ID!): TrainerTraineePayload
 
   """
+  Unclaims a Trainee by an Admin
+  """
+  adminUnclaimTrainee(id: ID!): AdminTraineePayload
+
+  """
   Updates the current trainee
   """
   updateCurrentTrainee(input: UpdateCurrentTraineeInput!): Trainee
@@ -212,7 +222,7 @@ type Mutation {
   """
   Updates day which is identified by the id argument.
   """
-  updateDay(status: String, id: ID!): Day
+  updateDay(status: String, status_split: String, id: ID!): Day
   updateEntry(id: ID!, input: EntryInput!): MutateEntryPayload!
   updateEntryOrder(entryId: ID!, dayId: ID!, orderId: Int!): MutateEntryPayload!
 
@@ -239,12 +249,14 @@ type Mutation {
   """
   Marks User to be deleted
   """
-  markUserForDeletion(id: ID!): UserInterface
+  adminMarkUserForDeletion(id: ID!): UserInterface
+  trainerMarkTraineeForDeletion(id: ID!): UserInterface
 
   """
   Unmarks User from deletion
   """
-  unmarkUserForDeletion(id: ID!): UserInterface
+  adminUnmarkUserForDeletion(id: ID!): UserInterface
+  trainerUnmarkTraineeForDeletion(id: ID!): UserInterface
 
   """
   Updates Trainee.
@@ -439,6 +451,7 @@ type Trainee implements UserInterface {
 
 input CreateTraineeInput {
   firstName: String!
+  course: String!
   lastName: String!
   email: String!
   startDate: String!
@@ -519,6 +532,10 @@ type Admin implements UserInterface {
 type TrainerTraineePayload {
   trainee: Trainee!
   trainer: Trainer!
+}
+
+type AdminTraineePayload {
+  trainee: Trainee!
 }
 
 input UserInput {

@@ -61,13 +61,16 @@ const DashboardPage: React.FunctionComponent = () => {
         <>
           {showDayInput && (
             <Container overflow={'visible'}>
-              <DayInput
-                primary
-                heading={getTodayHeading()}
-                reportStatus={reportForYearAndWeek?.status}
-                day={day}
-                disabled={day?.status === DayStatusEnum.Holiday}
-              />
+              {day && (
+                <DayInput
+                  primary
+                  term=""
+                  heading={getTodayHeading()}
+                  reportStatus={reportForYearAndWeek?.status}
+                  day={day}
+                  disabled={day?.status === DayStatusEnum.Holiday}
+                />
+              )}
             </Container>
           )}
           <StyledDashboardWeeks>
@@ -93,7 +96,7 @@ const DashboardPage: React.FunctionComponent = () => {
             <H1 center>{strings.dashboard.noReport.headline}</H1>
             <Paragraph center>{strings.dashboard.noReport.description}</Paragraph>
           </Box>
-          <Box>
+          <Box mt={4}>
             <Illustrations.EmptyStateHappy darkMode={isDarkMode} />
           </Box>
         </Flex>

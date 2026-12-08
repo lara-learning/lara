@@ -9,7 +9,9 @@ import {
   Entry,
   ReportStatus,
   useCreateCommentOnDayMutation,
+  useDeleteEntryMutation,
   useDayInputDataQuery,
+  useDayStatusSelectUpdateDayMutation,
   UserInterface,
   UserTypeEnum,
 } from '../graphql'
@@ -22,6 +24,31 @@ import Loader from './loader'
 import Total from './total'
 import { useDayHelper } from '../helper/day-helper'
 import { useToastContext } from '../hooks/use-toast-context'
+import { CheckBox } from './checkbox'
+import styled from 'styled-components'
+
+const SecondaryWrapper = styled.div`
+  display: flex;
+  padding: 24px 24px 0px;
+  justify-content: end;
+  align-items: center;
+`
+
+const Text = styled.p`
+  letter-spacing: 0.9px;
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: ${(props) => props.theme.lightFont};
+`
+
+const CBWrapper = styled.div`
+  display: flex;
+  align-items: center;
+`
 
 export interface EntryStatusType {
   message?: string
@@ -51,12 +78,12 @@ export const StatusTypes = {
 }
 
 interface DayInputProps {
-  day?: Pick<Day, 'id' | 'date' | 'status'> & {
+  day: Pick<Day, 'id' | 'date' | 'status' | 'status_split'> & {
     comments: (Pick<Comment, 'id' | 'text' | 'published'> & {
       user: Pick<UserInterface, 'id' | 'firstName' | 'lastName'>
     })[]
   } & {
-    entries: (Pick<Entry, 'id' | 'text' | 'time' | 'orderId'> & {
+    entries: (Pick<Entry, 'id' | 'text' | 'time' | 'orderId' | 'text_split'> & {
       comments: (Pick<Comment, 'id' | 'text' | 'published'> & {
         user: Pick<UserInterface, 'id' | 'firstName' | 'lastName'>
       })[]
@@ -66,6 +93,7 @@ interface DayInputProps {
   disabled?: boolean
   reportStatus?: ReportStatus
   primary?: boolean
+  term: string
   updateMessageDay?: (message: string, commentId: string) => void
   updateMessageEntry?: (
     message: string,
@@ -86,8 +114,11 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
   primary,
   updateMessageDay,
   updateMessageEntry,
+  term,
 }) => {
   const { getTotalMinutes } = useDayHelper()
+  const [mutate] = useDayStatusSelectUpdateDayMutation()
+  const [deleteEntryMutation] = useDeleteEntryMutation()
   const { addToast } = useToastContext()
 
   const { loading, data } = useDayInputDataQuery()
@@ -99,6 +130,12 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
     icon: 'Loader',
   })
 
+  const check_initial = () =>
+    day?.entries.reduce((acc, current) => (acc ? true : !!current.text_split), false) || !!day?.status_split
+
+  const initial: boolean = check_initial() === true
+
+  const [halfDays, setHalfDays] = React.useState<boolean>(initial)
   const [statusVisible, setStatusVisible] = React.useState(false)
   const [statusTimeout, setStatusTimeout] = React.useState<number>()
 
@@ -178,6 +215,7 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
       })
     })
   }
+  const hideHalfDays = day?.status === 'vacation' || day?.status === 'sick' || day?.status === 'holiday'
 
   const handleStatusChange = (newStatus: EntryStatusType) => {
     clearTimeout(statusTimeout)
@@ -198,6 +236,51 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
     return null
   }
 
+  const checkBox = () => {
+    const nextHalfDays = !halfDays
+    setHalfDays(nextHalfDays)
+
+    const id = day.id
+    const status_split = nextHalfDays ? DayStatusEnum.Work : ''
+
+    if (!nextHalfDays) {
+      let nextEntries = day.entries
+      const splitEntryIds = day.entries.filter((entry) => Boolean(entry.text_split)).map((entry) => entry.id)
+
+      splitEntryIds.forEach((entryId) => {
+        nextEntries = nextEntries.filter((e) => e.id !== entryId)
+
+        void deleteEntryMutation({
+          variables: { id: entryId },
+          optimisticResponse: {
+            deleteEntry: {
+              __typename: 'MutateEntryPayload',
+              day: {
+                __typename: 'Day',
+                id: day.id,
+                entries: nextEntries.map((e) => ({ __typename: 'Entry', id: e.id })),
+              },
+            },
+          },
+        })
+      })
+    }
+
+    void mutate({
+      variables: {
+        id,
+        status_split,
+      },
+      optimisticResponse: {
+        updateDay: {
+          __typename: 'Day',
+          id,
+          status_split: nextHalfDays ? DayStatusEnum.Work : undefined,
+        },
+      },
+    })
+  }
+
   const InputHeading = primary ? H1 : H2
 
   return (
@@ -206,7 +289,15 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
       inputHeader={
         <>
           <InputHeading noMargin>{getHeading()}</InputHeading>
-          {day && <DayStatusSelect disabled={disabled} day={day} />}
+          <CBWrapper>
+            {!hideHalfDays && (
+              <>
+                <CheckBox disabled={!!disabled} iconName="Checkbox" checked={halfDays} onClick={checkBox} />
+                {reportStatus !== ReportStatus.Review ? <Text>{strings.report.halfDays}</Text> : null}
+              </>
+            )}
+          </CBWrapper>
+          {day && <DayStatusSelect disabled={disabled} day={day} secondary={false} />}
         </>
       }
       statusVisibility={statusVisible}
@@ -232,13 +323,30 @@ const DayInput: React.FunctionComponent<DayInputProps> = ({
       }
     >
       <EntriesInput
+        term={term}
         handleStatusChange={handleStatusChange}
         day={day}
         reportStatus={reportStatus ?? ReportStatus.Todo}
         disabled={Boolean(disabled)}
         trainee={data.currentUser}
+        secondary={false}
         updateMessage={updateMessageEntry}
       />
+      {halfDays && (
+        <SecondaryWrapper>{day && <DayStatusSelect disabled={disabled} day={day} secondary={true} />}</SecondaryWrapper>
+      )}
+      {halfDays && day.status_split !== DayStatusEnum.Sick && day.status_split !== DayStatusEnum.Vacation && (
+        <EntriesInput
+          term={term}
+          handleStatusChange={handleStatusChange}
+          day={day}
+          secondary={true}
+          reportStatus={reportStatus ?? ReportStatus.Todo}
+          disabled={Boolean(disabled)}
+          trainee={data.currentUser}
+          updateMessage={updateMessageEntry}
+        />
+      )}
     </DayInputLayout>
   )
 }

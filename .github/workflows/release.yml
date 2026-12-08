@@ -7,6 +7,10 @@ on:
   release:
     types: [published]
 
+permissions:
+  contents: read
+  id-token: write
+
 jobs:
   install:
     uses: ./.github/workflows/reusable-install-job.yml

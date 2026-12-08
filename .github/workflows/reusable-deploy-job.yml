@@ -49,11 +49,14 @@ jobs:
       HOSTED_ZONE_ID: ${{ secrets.HOSTED_ZONE_ID }}
       FRONTEND_CERTIFICATE_ARN: ${{ secrets.FRONTEND_CERTIFICATE_ARN }}
       BACKEND_CERTIFICATE_ARN: ${{ secrets.BACKEND_CERTIFICATE_ARN }}
+      IMAGE_URL: ${{ secrets.IMAGE_URL }}
+      AVATAR_URL: ${{ secrets.AVATAR_URL }}
+      MICROSOFT_LOGIN_URL: ${{ secrets.MICROSOFT_LOGIN_URL }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v4
         with:
           node-version-file: '.nvmrc'
 
@@ -65,7 +68,7 @@ jobs:
             .yarn
           key: ${{ runner.os }}-modules-${{ hashFiles('**/yarn.lock') }}-in-${{ github.ref_name }}
 
-      - run: npm i -g osls
+      - run: npm i -g osls@3
 
       - name: Download built dist and lib
         uses: actions/download-artifact@v5
@@ -86,6 +89,8 @@ jobs:
         run: |
           echo "FRONTEND_URL_WITHOUT_HTTPS=$(echo ${{ secrets.FRONTEND_URL }} | sed 's/^https:\/\///')" >> $GITHUB_ENV
           echo "BACKEND_URL_WITHOUT_HTTPS=$(echo ${{ secrets.BACKEND_URL }} | sed 's/^https:\/\///')" >> $GITHUB_ENV
+          echo "STRIPPED_FRONTEND_URL=$(echo "${{ secrets.FRONTEND_URL }}" | sed -E 's#^(https?://[^/]+).*#\1#')" >> $GITHUB_ENV
+          echo "STRIPPED_BACKEND_URL=$(echo "${{ secrets.BACKEND_URL }}" | sed -E 's#^(https?://[^/]+).*#\1#')" >> $GITHUB_ENV
 
       - name: Deploy Frontend
         run: serverless s3sync bucket --bucket ${{ secrets.COMPANY_ABBREVIATION }}-lara-frontend-${{ inputs.target }}
