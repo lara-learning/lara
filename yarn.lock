@@ -556,13 +556,13 @@
     mnemonist "0.38.3"
     tslib "^2.6.2"
 
-"@aws-sdk/lib-dynamodb@3.1185.0", "@aws-sdk/lib-dynamodb@^3.1064.0", "@aws-sdk/lib-dynamodb@^3.474.0":
-  version "3.1185.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/lib-dynamodb/-/lib-dynamodb-3.1185.0.tgz#748bcf4beb3766970d1f2ed832f80a5d2c3f5f4f"
-  integrity sha512-RPu94oPPT+HXE2qVMLt8x0C6HVLcS+Vptw4JB7uOzqFdn9qh7PFPgYvFKX+Awn6k5Z8gA/gqjmfizdI/LOx34g==
+"@aws-sdk/lib-dynamodb@3.1186.0", "@aws-sdk/lib-dynamodb@^3.1064.0", "@aws-sdk/lib-dynamodb@^3.474.0":
+  version "3.1186.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/lib-dynamodb/-/lib-dynamodb-3.1186.0.tgz#ca4931f49a41c8f28b03a01e72fc8720a23f6829"
+  integrity sha512-b8k5qGroHwc6a398Grz+jTW2ONwxfNbDHgoV1HXNr4vDCK7VolplqPmAlMKP60Smkyl50DN3RrXWGuA9r38YCA==
   dependencies:
     "@aws-sdk/core" "^3.981.3"
-    "@aws-sdk/util-dynamodb" "^3.996.9"
+    "@aws-sdk/util-dynamodb" "^3.996.10"
     "@smithy/core" "^3.42.0"
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
@@ -682,7 +682,7 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/util-dynamodb@3.996.10", "@aws-sdk/util-dynamodb@^3.996.9":
+"@aws-sdk/util-dynamodb@3.996.10", "@aws-sdk/util-dynamodb@^3.996.10":
   version "3.996.10"
   resolved "https://registry.yarnpkg.com/@aws-sdk/util-dynamodb/-/util-dynamodb-3.996.10.tgz#9ca6b6cab801e52f0e714a60910946877b83a594"
   integrity sha512-HJu5UhSbMVks3zhTbFLuzazLeBMQmNV/8qqxPGXl9eeUaMwDlCU4vjCbOIkIL780AwGfqDKms7pcf1m25zy1ew==
