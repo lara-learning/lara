@@ -24,7 +24,7 @@
     "browser-image-compression": "^2.0.2",
     "date-fns": "4.4.0",
     "file-saver": "^2.0.2",
-    "framer-motion": "^12.23.12",
+    "framer-motion": "^15.0.2",
     "graphql": "^16.14.2",
     "imagetracerjs": "^1.2.6",
     "react": "^19.2.7",
