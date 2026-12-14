@@ -161,12 +161,12 @@
     rimraf "~2.2.8"
     streamsink "~1.2.0"
 
-"@aws-sdk/checksums@^3.1002.8":
-  version "3.1002.8"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/checksums/-/checksums-3.1002.8.tgz#10bbe48df51ab1edd11c52f27f7b9611c4d9fc72"
-  integrity sha512-ZyhZXsDqSDjJaOeg5w22mjeJK0bb9W2zWURxyDBCBxO1IoaAmKfZtbldEsjZn4TdCYojcfTP2Ei/4gBmma9RzA==
+"@aws-sdk/checksums@^3.1002.9":
+  version "3.1002.9"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/checksums/-/checksums-3.1002.9.tgz#429a8eaa823daec9ed7916c2fa120400b52f62b5"
+  integrity sha512-p6uSD4qGEqcHhe9nt9Q7j3cLD7WogBXgIN5q8y5puREscQbC182X9ls0BpHlQD0ww1K7M7lOa1N2uXqCJXrQ6A==
   dependencies:
-    "@aws-sdk/core" "^3.981.3"
+    "@aws-sdk/core" "^3.981.4"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
     "@smithy/types" "^4.21.0"
@@ -260,15 +260,15 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-s3@3.1186.0", "@aws-sdk/client-s3@^3.1064.0", "@aws-sdk/client-s3@^3.53.1", "@aws-sdk/client-s3@^3.975.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1186.0.tgz#e8fdb2fa6e6ac9b87cf24d5304f5f3172536534d"
-  integrity sha512-W1cFauCb/lz1tWgvt01jHex8Ro2hOBAAdHrxjg8eeqdPWzZxncZAtC0Kl5FUOMmWkAll79K00w1p8n2CH1bM1A==
+"@aws-sdk/client-s3@3.1189.0", "@aws-sdk/client-s3@^3.1064.0", "@aws-sdk/client-s3@^3.53.1", "@aws-sdk/client-s3@^3.975.0":
+  version "3.1189.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-s3/-/client-s3-3.1189.0.tgz#dbff67cf00a2f42a0921f979d53568a43d5e0210"
+  integrity sha512-0eiho1SqL66v6bTkXPr5wliyB+OYvvlXbF9/Xp9TuOPyF80UipPiU2sU4fbMkM9EIfrJyocCIfzFNMfZpod3iQ==
   dependencies:
-    "@aws-sdk/checksums" "^3.1002.8"
-    "@aws-sdk/core" "^3.981.3"
-    "@aws-sdk/credential-provider-node" "^3.972.101"
-    "@aws-sdk/middleware-sdk-s3" "^3.972.93"
+    "@aws-sdk/checksums" "^3.1002.9"
+    "@aws-sdk/core" "^3.981.4"
+    "@aws-sdk/credential-provider-node" "^3.972.102"
+    "@aws-sdk/middleware-sdk-s3" "^3.972.95"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
@@ -588,12 +588,12 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/middleware-sdk-s3@^3.972.93":
-  version "3.972.93"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/middleware-sdk-s3/-/middleware-sdk-s3-3.972.93.tgz#3347c9c79bb4cd306086cb3fef7d9628cf152881"
-  integrity sha512-9vyucsc8JyOGezLAlaD2ylqADBqKTk6L9xgZpKxWonepXSYnn1PxblM1+z16YAbxtPJp4xjbteyXBBH5Y1CxEA==
+"@aws-sdk/middleware-sdk-s3@^3.972.95":
+  version "3.972.95"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/middleware-sdk-s3/-/middleware-sdk-s3-3.972.95.tgz#c588d26bb5b238d6a9e42963a3a97551a8aacd47"
+  integrity sha512-i4UnQrMlqcYDgor/Rl0g795ONG2IbPRjH2b1g0Rr7p5WBQJ9n2tbcCRGNRk9fNqVmjk8t0uA+qW5drOP+WpNJA==
   dependencies:
-    "@aws-sdk/core" "^3.981.3"
+    "@aws-sdk/core" "^3.981.4"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
