@@ -278,12 +278,12 @@
     tslib "^2.6.2"
 
 "@aws-sdk/client-sesv2@^3.1064.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1186.0.tgz#83b33397b1793e4a67daf04068aee747aa3a4ed1"
-  integrity sha512-zjEfgqj7KDgHY/ld1COrwzh0JRtkoIquVMOVU4uMFXr2nsktDbZWDcvoCA1JQGgjmSLywKDCIKcc6q4o3G9V6Q==
+  version "3.1189.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1189.0.tgz#842c74f2e6bbf66d203d33fc8c9ab020c6a289e8"
+  integrity sha512-Z7CobMxwWrX7PHbiMzNDm0N+oEh3ML2PrRpJcoCR2enTjekgdYut4kNwPT6eQd5jxYP+L3T/9vM8I6s5vY/A4A==
   dependencies:
-    "@aws-sdk/core" "^3.981.3"
-    "@aws-sdk/credential-provider-node" "^3.972.101"
+    "@aws-sdk/core" "^3.981.4"
+    "@aws-sdk/credential-provider-node" "^3.972.102"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
