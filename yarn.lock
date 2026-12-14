@@ -246,13 +246,13 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-lambda@3.1186.0", "@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
-  version "3.1186.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1186.0.tgz#694c7977211a7c3c785851d3b7804a6d03e505d8"
-  integrity sha512-uaIJr8mFtJpRAi7uDL4yjyP3d3IXNF+KtFqB/w+79EH4ZIqngHgXtwKTKxt4KUw/Z7pfbPIDEHWZjeIXICKl4w==
+"@aws-sdk/client-lambda@3.1189.0", "@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
+  version "3.1189.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1189.0.tgz#211f940cf022309ad5c388234ce3a7fa5071ce56"
+  integrity sha512-3Gi8oDNXEn71Z95zl6SzXZgq4q54shTvtznX6s/FY4U52XCrGxp/DwQKrjb2rGmhfN4GVmY7qScCKg2u1vCleg==
   dependencies:
-    "@aws-sdk/core" "^3.981.3"
-    "@aws-sdk/credential-provider-node" "^3.972.101"
+    "@aws-sdk/core" "^3.981.4"
+    "@aws-sdk/credential-provider-node" "^3.972.102"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
     "@smithy/fetch-http-handler" "^5.8.1"
@@ -427,7 +427,7 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.101", "@aws-sdk/credential-provider-node@^3.972.102", "@aws-sdk/credential-provider-node@^3.972.92":
+"@aws-sdk/credential-provider-node@^3.972.102", "@aws-sdk/credential-provider-node@^3.972.92":
   version "3.972.102"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.972.102.tgz#54fa0d72512119b41bc6888efc934876ecf88595"
   integrity sha512-3DjaZ556SIprdaZKxXgTZVjaBOZluAxdr8/IF4fq18U7bhsdKTYtKJ4hMDNljteX2LFOChcOvbU4BZSqWZYr1A==
@@ -4368,9 +4368,9 @@
     react-webcam "*"
 
 "@types/react@*", "@types/react@^19.1.1", "@types/react@^19.1.10", "@types/react@^19.2.17":
-  version "19.3.3"
-  resolved "https://registry.yarnpkg.com/@types/react/-/react-19.3.3.tgz#eba04bdeb1862d66507c2b49ee23ab71d554cb04"
-  integrity sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==
+  version "19.3.4"
+  resolved "https://registry.yarnpkg.com/@types/react/-/react-19.3.4.tgz#882a2b342cabbe05d451dad63be6d55bce579c2f"
+  integrity sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==
   dependencies:
     csstype "^3.2.2"
 
