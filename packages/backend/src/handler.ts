@@ -77,6 +77,23 @@ const characterLimitPlugin: ApolloServerPlugin = {
   },
 }
 
+const errorLoggingPlugin: ApolloServerPlugin = {
+  async requestDidStart() {
+    return {
+      async didEncounterErrors({ errors, operationName }) {
+        for (const err of errors) {
+          console.error('GraphQL execution error', {
+            operationName,
+            message: err.message,
+            path: err.path,
+            originalMessage: err.originalError?.message,
+          })
+        }
+      },
+    }
+  },
+}
+
 const apolloServer = new ApolloServer({
   schema,
   ...protection,
@@ -91,6 +108,7 @@ const apolloServer = new ApolloServer({
   plugins: [
     ...protection.plugins,
     characterLimitPlugin,
+    errorLoggingPlugin,
     ...(enableDevelopmentTools
       ? [
           ApolloServerPluginLandingPageGraphQLPlayground({
