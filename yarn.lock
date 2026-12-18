@@ -292,7 +292,7 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/core@^3.979.1", "@aws-sdk/core@^3.981.4", "@aws-sdk/core@^3.982.0", "@aws-sdk/core@^3.982.2":
+"@aws-sdk/core@^3.979.1", "@aws-sdk/core@^3.982.0", "@aws-sdk/core@^3.982.2":
   version "3.982.2"
   resolved "https://registry.yarnpkg.com/@aws-sdk/core/-/core-3.982.2.tgz#d4c95ce86bd6011278ffa4ff3c63f23e4bd2b12c"
   integrity sha512-HfR8wRRXRAXC1/baKX3oLhTd9oky9ZRaDLSRFx8wufNH0eiOgLBbiaaJ6cInbNePQ5Udl4dlP8KqX7f4wScFQg==
@@ -1254,15 +1254,7 @@
   resolved "https://registry.yarnpkg.com/@emotion/unitless/-/unitless-0.8.1.tgz#182b5a4704ef8ad91bde93f7a860a88fd92c79a3"
   integrity sha512-KOEGMu6dmJZtpadb476IsZBclKvILjopjUii3V+7MnXIQCYh8W3NgNcgwo21n9LXZX6EDIKvqfjYxXebDwxKmQ==
 
-"@envelop/core@^3.0.0":
-  version "3.0.6"
-  resolved "https://registry.yarnpkg.com/@envelop/core/-/core-3.0.6.tgz#e55c3564d05d648b0356a1c465aa90b0c51f485d"
-  integrity sha512-06t1xCPXq6QFN7W1JUEf68aCwYN0OUDNAIoJe7bAqhaoa2vn7NCcuX1VHkJ/OWpmElUgCsRO6RiBbIru1in0Ig==
-  dependencies:
-    "@envelop/types" "3.0.2"
-    tslib "^2.5.0"
-
-"@envelop/core@^5.4.0":
+"@envelop/core@^5.2.3", "@envelop/core@^5.4.0":
   version "5.6.1"
   resolved "https://registry.yarnpkg.com/@envelop/core/-/core-5.6.1.tgz#a3c8941786f3cd6e2835de788d982f8f986d03be"
   integrity sha512-KEbJ7yrAA+W7IY9MZzpZJ77w/72ndaV/16+hhPapd+0Ohjqffl0mmF3QWy62/m3nRP4qidD+1eiEjJhS/O38Tg==
@@ -1278,13 +1270,6 @@
   integrity sha512-FuexE2qd3Yc1Kh1DjTliwGxb9kyyv4ySBNnfJOxnQasVmGdcqX6AkkO5sIMxLWFRftp8PErOcIn2dQW/1RwytQ==
   dependencies:
     "@whatwg-node/promise-helpers" "^1.2.1"
-    tslib "^2.5.0"
-
-"@envelop/types@3.0.2":
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/@envelop/types/-/types-3.0.2.tgz#a4b29375b7fcee39bb5830f87f66bbc815cf305e"
-  integrity sha512-pOFea9ha0EkURWxJ/35axoH9fDGP5S2cUu/5Mmo9pb8zUf+TaEot8vB670XXihFEn/92759BMjLJNWBKmNhyng==
-  dependencies:
     tslib "^2.5.0"
 
 "@envelop/types@^5.2.2":
@@ -1425,96 +1410,84 @@
   resolved "https://registry.yarnpkg.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz#b21affb804cc167c133d95f45b3a1dc1323b9a87"
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
 
-"@escape.tech/graphql-armor-block-field-suggestions@^1.4.0":
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-block-field-suggestions/-/graphql-armor-block-field-suggestions-1.4.1.tgz#0b0120c98ca87c26f17de4a8b5f68826f695e339"
-  integrity sha512-lHtOHhWCNql5R7UZRXjZVepxaBLJdVMnkDomRzot1tbQYQ7HowGgM91HEQGVXeqxWVrNzjfpQD+f71ChPL/Iiw==
+"@escape.tech/graphql-armor-block-field-suggestions@3.0.2":
+  version "3.0.2"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-block-field-suggestions/-/graphql-armor-block-field-suggestions-3.0.2.tgz#daccce5e365f4745e4ccede985ccbae31738cc4f"
+  integrity sha512-e06d7C9HhhVVqiqltNf0R8CWzxM0e0qs8Gpa0nmXVOFeIIKpj6VO9O9tq/2jkWVwqVa/LQRnBQyU9ZxuXZHQcg==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
+    "@envelop/core" "^5.2.3"
 
-"@escape.tech/graphql-armor-cost-limit@^1.7.0":
-  version "1.7.3"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-cost-limit/-/graphql-armor-cost-limit-1.7.3.tgz#c4cb4a563772c2e38fa5be9e3ee5244a7a413213"
-  integrity sha512-pXYjppNf1R1JxKbpkt22RZtWJesfmENE9kId8ciwebhrPv7XpPHyuZoQ48ifVZKvWJPojaJf6grveaZko9GvmA==
+"@escape.tech/graphql-armor-cost-limit@2.4.4":
+  version "2.4.4"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-cost-limit/-/graphql-armor-cost-limit-2.4.4.tgz#72af5b46dbc20d1f8e444a50a439ad989ab234ca"
+  integrity sha512-xbgCyUWH9+FyIDROYOqDkWkD6tpBpm8/xsxvkKqeopQACTHHI/tlrGyDubxbx+AZschOtUwuMA0Eh2ofUsbnAA==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.1"
+    "@envelop/core" "^5.2.3"
+    "@escape.tech/graphql-armor-types" "0.7.1"
 
-"@escape.tech/graphql-armor-max-aliases@^1.6.1":
-  version "1.7.2"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-aliases/-/graphql-armor-max-aliases-1.7.2.tgz#f3890853069c33fd08bd509d6d61e2ab32f1149c"
-  integrity sha512-eegua9E2Q0UvqIMPT31Lo0Xng2AQj662wjWGbAXOGHUOsKzzhe1y1qWwTRP13uvhdMNI+RTfjNJ5Su+5flWrOA==
+"@escape.tech/graphql-armor-max-aliases@2.6.3":
+  version "2.6.3"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-aliases/-/graphql-armor-max-aliases-2.6.3.tgz#7e2a749f7022c6995ba42bb581eff5e21418d1db"
+  integrity sha512-OXdqi9pyfcRC9NTLqkVqO6uBnkwizYSlZjGZlHctlkZ7/x3HuKBrS3pyylMmRIK4+yo1ovjkzTI534HRQPsVIw==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.1"
+    "@envelop/core" "^5.2.3"
+    "@escape.tech/graphql-armor-types" "0.7.1"
 
-"@escape.tech/graphql-armor-max-depth@^1.8.1":
-  version "1.8.4"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-depth/-/graphql-armor-max-depth-1.8.4.tgz#ace50e5f7a17c44091739c468bd759eb00da3f4f"
-  integrity sha512-2RYjMVbguxltbWVcTEQGXPzcFc7Lo2wUdbLSQ4as2QeSmr2IqRbW5fNe/Jy8uiEhOOelia59J8xuua+0lxC3Kg==
+"@escape.tech/graphql-armor-max-depth@2.4.3":
+  version "2.4.3"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-depth/-/graphql-armor-max-depth-2.4.3.tgz#42e387c74d1b038ced68e51eb01784085c62f1d2"
+  integrity sha512-jGo3uqjWhiHEU0dIqyTfbBxJdJabx5AkM7neH4qP6PKouh3k8AhCPfY277HZHTiLBBOLterXU87CILek88bkHw==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.1"
+    "@envelop/core" "^5.2.3"
+    "@escape.tech/graphql-armor-types" "0.7.1"
 
-"@escape.tech/graphql-armor-max-directives@^1.6.1":
-  version "1.6.5"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-directives/-/graphql-armor-max-directives-1.6.5.tgz#a7dda391222f6889398cb0a6f4b7cf4a47a42dce"
-  integrity sha512-ra++yhDJQAO1iWfiF2pTnX6YLEJbngr983w/3XdVWOJ76WMj9wF8r71t3ke31A3gUCi6qnguQCKpLWLZCmlTYg==
+"@escape.tech/graphql-armor-max-directives@2.3.2":
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-directives/-/graphql-armor-max-directives-2.3.2.tgz#71a91a4a58e03bd1991c103213d23661df77731e"
+  integrity sha512-67tvm4iOc9ea9yKs6BJIE2vxlepc7Bbne4RtZBCQ/tliHCMW3HqylwmKo7acNZGtTM6LD4RmKYSiBiwUYqTXdQ==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.1"
+    "@envelop/core" "^5.2.3"
+    "@escape.tech/graphql-armor-types" "0.7.1"
 
-"@escape.tech/graphql-armor-max-tokens@^1.3.1":
-  version "1.3.2"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-tokens/-/graphql-armor-max-tokens-1.3.2.tgz#599508b382be6b0829055a8be63c71315b8d8d33"
-  integrity sha512-HeLxT7Hp6qG1oiYKNgtfMIeAj1QRG1zcb/3Gh6gxLGxp4Gom7RJOa8YiecLA8HI1YzYwaSie4+fyZ7AGQAXtRQ==
+"@escape.tech/graphql-armor-max-tokens@2.5.2":
+  version "2.5.2"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-max-tokens/-/graphql-armor-max-tokens-2.5.2.tgz#899d510cc787ff2d07f8df81310b2a10c3e0cb8c"
+  integrity sha512-uIAbMkcnwb2Qau4ZEvZfNKK+wn+7yCaYHotRl8AgZQbJRxWFQc+DEcr8QXH7I5VYf4P/zvRj4JGn24RqSHX9Hw==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
   optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.1"
+    "@envelop/core" "^5.2.3"
+    "@escape.tech/graphql-armor-types" "0.7.1"
 
-"@escape.tech/graphql-armor-types@0.4.0":
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-types/-/graphql-armor-types-0.4.0.tgz#e6cf37429ce3ca583d3b46e32d76b4ae0b552118"
-  integrity sha512-E78TUacOz70tFK4mKOTrJE/ar2Z9hiDM0dcxau3GBffozWVGNqLmCt4JJeahlJieldJuXfhaJestRJuVVCWm5g==
+"@escape.tech/graphql-armor-types@0.7.1":
+  version "0.7.1"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-types/-/graphql-armor-types-0.7.1.tgz#38fd38dd8d51c5da05d7f3dcc7309486e110c90c"
+  integrity sha512-6UPUYJIEKxu8AR4uIS9zRXjsSm5cxjaxqBgu10gJp9AHJNVoiCFcTvEE2hjx4NhK6WVBHMuzspUSTfUaKgKeaA==
   dependencies:
-    graphql "^16.0.0"
+    graphql "^16.10.0"
 
-"@escape.tech/graphql-armor-types@0.4.1":
-  version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor-types/-/graphql-armor-types-0.4.1.tgz#b9683bb14e44a6024cdf2afd0e0237bcebfba30e"
-  integrity sha512-72Rvwn8A0z6IYrNPn90948ZrOPD5HVVZNnawHSNTnS2OapBeImg/24l2BUOjQe+PRmu9mQ5INIWaSw8FDUM+0A==
+"@escape.tech/graphql-armor@3.2.1":
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor/-/graphql-armor-3.2.1.tgz#27573c3a9841f078c5b32723e30ba36191089e44"
+  integrity sha512-GyKX8oRMCBF6vtR5Uwkq9EWooWdicm0x5kwlGEUzmo9gIIv5EZ3MsSE028nWRaLkyV/wsCfKdMxvvh4oeglX8w==
   dependencies:
-    graphql "^16.0.0"
-
-"@escape.tech/graphql-armor@1.7.0":
-  version "1.7.0"
-  resolved "https://registry.yarnpkg.com/@escape.tech/graphql-armor/-/graphql-armor-1.7.0.tgz#6dbef73070d1d717f1f5b24bf1d816b8429d6340"
-  integrity sha512-l3UNNfOyqBDe27rhtvpG/kPmHFO40hZeoxlEUfDLDLlX7i3Uwr1hahd0FUpycGMjVbbVMIRLVrElgyoxpdBd+g==
-  dependencies:
-    "@escape.tech/graphql-armor-block-field-suggestions" "^1.4.0"
-    "@escape.tech/graphql-armor-cost-limit" "^1.7.0"
-    "@escape.tech/graphql-armor-max-aliases" "^1.6.1"
-    "@escape.tech/graphql-armor-max-depth" "^1.8.1"
-    "@escape.tech/graphql-armor-max-directives" "^1.6.1"
-    "@escape.tech/graphql-armor-max-tokens" "^1.3.1"
-    graphql "^16.0.0"
-  optionalDependencies:
-    "@envelop/core" "^3.0.0"
-    "@escape.tech/graphql-armor-types" "0.4.0"
-    apollo-server-core "^3.10.0"
-    apollo-server-types "^3.6.0"
+    "@escape.tech/graphql-armor-block-field-suggestions" "3.0.2"
+    "@escape.tech/graphql-armor-cost-limit" "2.4.4"
+    "@escape.tech/graphql-armor-max-aliases" "2.6.3"
+    "@escape.tech/graphql-armor-max-depth" "2.4.3"
+    "@escape.tech/graphql-armor-max-directives" "2.3.2"
+    "@escape.tech/graphql-armor-max-tokens" "2.5.2"
+    graphql "^16.10.0"
 
 "@eslint-community/eslint-utils@^4.8.0", "@eslint-community/eslint-utils@^4.9.1":
   version "4.10.1"
@@ -5350,7 +5323,7 @@ apollo-reporting-protobuf@^3.4.0:
   dependencies:
     "@apollo/protobufjs" "1.2.6"
 
-apollo-server-core@^3.10.0, apollo-server-core@^3.13.0:
+apollo-server-core@^3.13.0:
   version "3.13.0"
   resolved "https://registry.yarnpkg.com/apollo-server-core/-/apollo-server-core-3.13.0.tgz#ad6601fbb34cc97eedca27a9fb0b5738d11cd27d"
   integrity sha512-v/g6DR6KuHn9DYSdtQijz8dLOkP78I5JSVJzPkARhDbhpH74QNwrQ2PP2URAPPEDJ2EeZNQDX8PvbYkAKqg+kg==
@@ -5426,7 +5399,7 @@ apollo-server-plugin-base@^3.7.2:
   dependencies:
     apollo-server-types "^3.8.0"
 
-apollo-server-types@^3.6.0, apollo-server-types@^3.8.0:
+apollo-server-types@^3.8.0:
   version "3.8.0"
   resolved "https://registry.yarnpkg.com/apollo-server-types/-/apollo-server-types-3.8.0.tgz#d976b6967878681f715fe2b9e4dad9ba86b1346f"
   integrity sha512-ZI/8rTE4ww8BHktsVpb91Sdq7Cb71rdSkXELSwdSR0eXu600/sY+1UXhTWdiJvk+Eq5ljqoHLwLbY2+Clq2b9A==
@@ -9118,7 +9091,7 @@ graphql@*:
   resolved "https://registry.yarnpkg.com/graphql/-/graphql-17.0.2.tgz#05ff6f18e0801e8d040d46957eba712c1459d5d7"
   integrity sha512-FRWbddMxfkjiB7z+aQDWIR+E34xo9I8c9mtK2RPv8PmMzKRvrdsreHL/Ui/TmwHJfhHChEtsFPyMHKI+xuarQQ==
 
-graphql@^16.0.0, graphql@^16.14.2:
+graphql@^16.10.0, graphql@^16.14.2:
   version "16.15.0"
   resolved "https://registry.yarnpkg.com/graphql/-/graphql-16.15.0.tgz#9e87af2e3adb6808cf3bde1c4f0bbfa675b4bac1"
   integrity sha512-32kz9FecohDiC/tgcViwnRXM7HFBVTPiW7pHO+DikKOI5KjhU/jNULOReXsrFqt2WAYbE9xFXsTffJw6iTO8qw==
