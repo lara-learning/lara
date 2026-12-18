@@ -15,7 +15,7 @@
     "@aws-sdk/client-dynamodb": "3.1190.0",
     "@aws-sdk/client-lambda": "3.1189.0",
     "@aws-sdk/lib-dynamodb": "3.1190.0",
-    "@aws-sdk/s3-request-presigner": "3.1189.0",
+    "@aws-sdk/s3-request-presigner": "3.1190.0",
     "@aws-sdk/util-dynamodb": "3.996.10",
     "@escape.tech/graphql-armor": "1.7.0",
     "@graphql-tools/schema": "^10.0.31",
