@@ -201,14 +201,14 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-dynamodb@3.1189.0", "@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.474.0":
-  version "3.1189.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1189.0.tgz#b2cf62f6d24e84d2a0b00ef6945dbfd47b71dc91"
-  integrity sha512-bHiscJdwnlzh5GD7vXlvJcKedGXRrXHjBJYH203ss/MubyWUSe16znC9gezAydrwz4qXE0Pu8vqoNtugyoz6GQ==
+"@aws-sdk/client-dynamodb@3.1190.0", "@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.474.0":
+  version "3.1190.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1190.0.tgz#67cedc10a5be32e5fc781fee247fbfff08514638"
+  integrity sha512-BzZMxqSYw2TGWhMHlwviEaKvZl0O14I15A+CpUPdE/2T/Z2g8KOJUHJzZNs8nUoIlAmzrCgpSWnbJXLjWbk1tw==
   dependencies:
-    "@aws-sdk/core" "^3.981.4"
-    "@aws-sdk/credential-provider-node" "^3.972.102"
-    "@aws-sdk/dynamodb-codec" "^3.973.64"
+    "@aws-sdk/core" "^3.982.0"
+    "@aws-sdk/credential-provider-node" "^3.973.0"
+    "@aws-sdk/dynamodb-codec" "^3.973.65"
     "@aws-sdk/middleware-endpoint-discovery" "^3.972.41"
     "@aws-sdk/types" "^3.975.2"
     "@smithy/core" "^3.42.0"
@@ -539,13 +539,13 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/dynamodb-codec@^3.973.64":
-  version "3.973.64"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/dynamodb-codec/-/dynamodb-codec-3.973.64.tgz#4eb51e3d097f27053345c947f3a6a783a5d5b328"
-  integrity sha512-YJQFwmsRc9nXFUpvq1qo9ACkKmylBAzK7GRahVEvkixq8RgKv7vR1T+dXQHFCzEqKicJVxlVNK48D56dg+nigg==
+"@aws-sdk/dynamodb-codec@^3.973.65":
+  version "3.973.67"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/dynamodb-codec/-/dynamodb-codec-3.973.67.tgz#d104dc62186632535f09e57aa722c203e1f3dbb7"
+  integrity sha512-FRv8VWZC1Q4dbloCjGk9CqtV1Ghv7BJ55AjOVK4QqOt6k7wTZ2yUVEGTCoBlsC6ZkbiehJMu+1cMngEannec0A==
   dependencies:
-    "@aws-sdk/core" "^3.981.4"
-    "@smithy/core" "^3.42.0"
+    "@aws-sdk/core" "^3.982.2"
+    "@smithy/core" "^3.43.2"
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
