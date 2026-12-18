@@ -15,7 +15,7 @@
     "@aws-sdk/types": "3.975.2",
     "@lara/api": "^1.0.0",
     "@lara/components": "^1.0.0",
-    "@sparticuz/chromium": "149.0.0",
+    "@sparticuz/chromium": "158.0.1",
     "adm-zip": "^0.6.1",
     "puppeteer-core": "25.19.0",
     "react": "^19.2.7",
