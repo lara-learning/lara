@@ -278,21 +278,21 @@
     tslib "^2.6.2"
 
 "@aws-sdk/client-sesv2@^3.1064.0":
-  version "3.1190.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1190.0.tgz#f5caafbcfaf023827e4bf973867d79e55b1df9e9"
-  integrity sha512-NR/JEn7+3WjS0Qvt4tqpch/4YXIYTQMrzgfnhnlmCzFz0gmuumshUp0GdqvCQsTBHI0BkRPc1xM1sq+epOrpVQ==
+  version "3.1193.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sesv2/-/client-sesv2-3.1193.0.tgz#21c5a0417fcca2e7493d98ca0ad28edfe976cd4e"
+  integrity sha512-21BmefnUBZ+3tfJFI/C2OzId2d05V2TrZ3w0IibRL0nH/2Dsi+D22u0OXkjo9Fsr3fYC9IcvvmRXkPcot89U6g==
   dependencies:
-    "@aws-sdk/core" "^3.982.0"
-    "@aws-sdk/credential-provider-node" "^3.973.0"
+    "@aws-sdk/core" "^3.982.2"
+    "@aws-sdk/credential-provider-node" "^3.973.2"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
     "@aws-sdk/types" "^3.975.2"
-    "@smithy/core" "^3.42.0"
+    "@smithy/core" "^3.43.2"
     "@smithy/fetch-http-handler" "^5.8.1"
     "@smithy/node-http-handler" "^4.14.2"
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/core@^3.979.1", "@aws-sdk/core@^3.981.4", "@aws-sdk/core@^3.982.0", "@aws-sdk/core@^3.982.2":
+"@aws-sdk/core@^3.979.1", "@aws-sdk/core@^3.982.0", "@aws-sdk/core@^3.982.2":
   version "3.982.2"
   resolved "https://registry.yarnpkg.com/@aws-sdk/core/-/core-3.982.2.tgz#d4c95ce86bd6011278ffa4ff3c63f23e4bd2b12c"
   integrity sha512-HfR8wRRXRAXC1/baKX3oLhTd9oky9ZRaDLSRFx8wufNH0eiOgLBbiaaJ6cInbNePQ5Udl4dlP8KqX7f4wScFQg==
@@ -427,7 +427,7 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.973.0":
+"@aws-sdk/credential-provider-node@^3.972.92", "@aws-sdk/credential-provider-node@^3.973.0", "@aws-sdk/credential-provider-node@^3.973.2":
   version "3.973.2"
   resolved "https://registry.yarnpkg.com/@aws-sdk/credential-provider-node/-/credential-provider-node-3.973.2.tgz#ab5c8d6f014cab2281e81fe222e0f8ebfa0a434d"
   integrity sha512-iChm8x0NFwCXSfYzCuA1IS33fnW4N3EZCuwItMy1pOCMwVH5OLCIxjO82btS45oQvMgnDObUsSf9s80Yox8XMQ==
