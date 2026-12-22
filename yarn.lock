@@ -646,10 +646,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/s3-request-presigner@3.1193.0":
-  version "3.1193.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/s3-request-presigner/-/s3-request-presigner-3.1193.0.tgz#09f7bdf3231dbd4faf3765b897bc672f724c13cf"
-  integrity sha512-zRWu6x3Tnu5qpF5U2b0OVzMKFaIXBbWCBC4kpxc0YMPl3vyo3WiTNMydPRBoZr+NhTqhyChepbd1yczL49tppQ==
+"@aws-sdk/s3-request-presigner@3.1194.0":
+  version "3.1194.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/s3-request-presigner/-/s3-request-presigner-3.1194.0.tgz#50c42a8286f36dba78baf07bc8bc1dfb681ff18e"
+  integrity sha512-HdGZ8zAS3UJDEgaUCIArNvoBVk8CrOtqTTjQveApz3XPY0mX0ay36u5ZUm8RViMbhF9OBbj2oYiAT67shOuxhA==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/signature-v4-multi-region" "^3.996.53"
