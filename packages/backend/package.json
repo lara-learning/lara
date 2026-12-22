@@ -18,7 +18,7 @@
     "@aws-sdk/s3-request-presigner": "3.1194.0",
     "@aws-sdk/util-dynamodb": "3.996.11",
     "@escape.tech/graphql-armor": "1.7.0",
-    "@graphql-tools/schema": "^10.0.31",
+    "@graphql-tools/schema": "^11.0.10",
     "@lara/api": "^1.0.0",
     "apollo-server-lambda": "^3.13.0",
     "casual": "^1.6.2",
