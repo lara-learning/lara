@@ -4165,9 +4165,9 @@
     adm-zip "*"
 
 "@types/aws-lambda@^8.10.161", "@types/aws-lambda@^8.10.162", "@types/aws-lambda@^8.10.76":
-  version "8.10.165"
-  resolved "https://registry.yarnpkg.com/@types/aws-lambda/-/aws-lambda-8.10.165.tgz#3e6d008e46f64fc2448c808e75938ce926c348e1"
-  integrity sha512-zV/gCSRMFsLEmU/IjbDSP62ASJYKQx2CGR1nuwUFJapA3kDYdB1xQ9JUkUDo+N0Mx9j69qTJK6i41ZpGvILvQQ==
+  version "8.10.166"
+  resolved "https://registry.yarnpkg.com/@types/aws-lambda/-/aws-lambda-8.10.166.tgz#28f4a02e070397257e7b71442f6a9f5f84d16c5d"
+  integrity sha512-D0K6JnYd9O8ufmvN+bVyiPuTXjwA1ip57btiuKtLgccYKbmyV1vWJdS/h2vd2IEYddCaTXpb3sxOTya1PLYjgA==
 
 "@types/babel__core@^7.20.5":
   version "7.20.5"
