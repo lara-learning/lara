@@ -5682,12 +5682,12 @@ available-typed-arrays@^1.0.7:
   dependencies:
     possible-typed-array-names "^1.0.0"
 
-aws-dynamodb-local@^0.0.14:
-  version "0.0.14"
-  resolved "https://registry.yarnpkg.com/aws-dynamodb-local/-/aws-dynamodb-local-0.0.14.tgz#a40b15324df25531e155d07ceb2f29862f6738a5"
-  integrity sha512-LrpP9L4kFT+uOviDsDoRVouvTwHLoIbUkJCJ3xT0VIZkowJC5t/zHLds0gLxHVUn35BrbgKHhDK2H4+ylCihbQ==
+aws-dynamodb-local@^0.0.15:
+  version "0.0.15"
+  resolved "https://registry.yarnpkg.com/aws-dynamodb-local/-/aws-dynamodb-local-0.0.15.tgz#492a7c6a9d3684523e3f926ce2549aa79a4e0012"
+  integrity sha512-GJP0B2xYOS1JEjrElYq/d39BqQIV6Z1aP937LyNRCpiJMHyCKSpyWVoJtZ46rd0HkNmPmlZvAJh7elwbimo8jQ==
   dependencies:
-    tar "^7.5.6"
+    tar "^8.0.5"
 
 aws-sdk@^2.1693.0, aws-sdk@^2.346.0:
   version "2.1693.0"
@@ -14446,13 +14446,13 @@ serve-static@~1.16.2:
     send "~0.19.1"
 
 serverless-dynamodb@^0.2.58:
-  version "0.2.58"
-  resolved "https://registry.yarnpkg.com/serverless-dynamodb/-/serverless-dynamodb-0.2.58.tgz#314b10840914c4d640677061d58c7ab789669f22"
-  integrity sha512-HGNmaHu2RnjAjyDHh3v9q9aFs2Ypu6A67mlJdAcROHaRXkfIpRwir8dnOu6mwRKMHzPpHQZ5pRWa++mFkOAsZg==
+  version "0.2.59"
+  resolved "https://registry.yarnpkg.com/serverless-dynamodb/-/serverless-dynamodb-0.2.59.tgz#156bffc72770168dffe5b7027743f2936310fcad"
+  integrity sha512-v9jNK62FBwoyOjmdzNLF1drJVu2jsubcSKOD2B8ppMJcSkPewIKNyNmRbNbidyZalNE3rfnHZguaK8nNHhVAiA==
   dependencies:
     "@aws-sdk/client-dynamodb" "^3.474.0"
     "@aws-sdk/lib-dynamodb" "^3.474.0"
-    aws-dynamodb-local "^0.0.14"
+    aws-dynamodb-local "^0.0.15"
 
 serverless-iam-roles-per-function@^3.2.0:
   version "3.2.0"
@@ -15411,7 +15411,7 @@ tar@7.5.11:
     minizlib "^3.1.0"
     yallist "^5.0.0"
 
-tar@^7.4.3, tar@^7.5.4, tar@^7.5.6:
+tar@^7.4.3, tar@^7.5.4:
   version "7.5.22"
   resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.22.tgz#a696f998136e71487dc3f869a85bba2c67971ba9"
   integrity sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==
@@ -15421,6 +15421,11 @@ tar@^7.4.3, tar@^7.5.4, tar@^7.5.6:
     minipass "^7.1.2"
     minizlib "^3.1.0"
     yallist "^5.0.0"
+
+tar@^8.0.5:
+  version "8.1.12"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.12.tgz#1f7eeefc430a9ce82f51f59ff294d10bd0dfa08e"
+  integrity sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==
 
 teex@^1.0.1:
   version "1.0.1"
