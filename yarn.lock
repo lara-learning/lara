@@ -262,10 +262,10 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-lambda@3.1194.0", "@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
-  version "3.1194.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1194.0.tgz#9e0e13f36eb0462adcb09384d15af49cc70e6672"
-  integrity sha512-0/V+n9qbxYm0ZUvlLA9VVKSJmkoVSRzkSuYgytsOozRqfjmYC3Pi52sapxvbLXlnIjM3fFX0FAQPZgd0zcCz4Q==
+"@aws-sdk/client-lambda@3.1195.0", "@aws-sdk/client-lambda@^3.1152.0", "@aws-sdk/client-lambda@^3.636.0", "@aws-sdk/client-lambda@^3.975.0":
+  version "3.1195.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1195.0.tgz#a9525b06153753f3cecf8f24cb12d08166d4787f"
+  integrity sha512-hD2TUs2pG8KMuPo5IbAcc+CRGOerJbsvbAsX6EBoAP/ShRSzl2XUBDQIjRtjTQty9JgeB6FPoeZFGgbWzCs94Q==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
