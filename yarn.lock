@@ -201,23 +201,7 @@
     "@smithy/types" "^4.19.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-dynamodb@3.1195.0":
-  version "3.1195.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1195.0.tgz#e798550af9fe34737d34809db5e6a3d080980c2e"
-  integrity sha512-Sn1Ebp3HV2oAS3GPO1HMMzRkQFK4x5eIOAxOx2GXG8WB8Le+UUnLhKQLkIw+vx7jWMNBIz3PADCdOMVU5oGGnw==
-  dependencies:
-    "@aws-sdk/core" "^3.982.2"
-    "@aws-sdk/credential-provider-node" "^3.973.2"
-    "@aws-sdk/dynamodb-codec" "^3.973.67"
-    "@aws-sdk/middleware-endpoint-discovery" "^3.972.43"
-    "@aws-sdk/types" "^3.975.2"
-    "@smithy/core" "^3.43.2"
-    "@smithy/fetch-http-handler" "^5.8.1"
-    "@smithy/node-http-handler" "^4.14.2"
-    "@smithy/types" "^4.21.0"
-    tslib "^2.6.2"
-
-"@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.1195.0", "@aws-sdk/client-dynamodb@^3.474.0":
+"@aws-sdk/client-dynamodb@3.1197.0", "@aws-sdk/client-dynamodb@^3.1064.0", "@aws-sdk/client-dynamodb@^3.1195.0", "@aws-sdk/client-dynamodb@^3.474.0":
   version "3.1197.0"
   resolved "https://registry.yarnpkg.com/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1197.0.tgz#f7912f50b448077fd26a782bacc90635a2f02005"
   integrity sha512-IYsuA6EhVWOm2L6xPiYnsvCvHGjoORR1z/bLzw4ezdiL/Ldxg7Jcj4qoaDsJPy2hh2bsbB4BISkRlkji44/eLA==
