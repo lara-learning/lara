@@ -2943,12 +2943,12 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@jsep-plugin/assignment@^1.3.0":
+"@jsep-plugin/assignment@^1.3.0", "@jsep-plugin/assignment@^1.4.0":
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/@jsep-plugin/assignment/-/assignment-1.4.0.tgz#b1278faf785da77d3312a62cc320a1d10962b8da"
   integrity sha512-nw2Px23Eirx0PFTVoPrb3FEq9Wkmg6vxcDtt38MtBCf1G0tjLCB9cK+3seOXyiw+6+aalgYhvJabQbWwMVKlEQ==
 
-"@jsep-plugin/regex@^1.0.4":
+"@jsep-plugin/regex@^1.0.4", "@jsep-plugin/regex@^1.1.0":
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/@jsep-plugin/regex/-/regex-1.1.0.tgz#3460b0b84cf3294dbfee86a3928d944589a739b8"
   integrity sha512-2Vkbda+XRjK6VTI6Lrh0sNBuMT8mZ51EhqMvO+V2rSdmqjs7NAGssxPZfkL23EFzYfSrvxyd1ZjOdqPQMM50og==
@@ -10754,7 +10754,7 @@ js-yaml@^5.2.2, js-yaml@^5.5.0:
   dependencies:
     argparse "^3.0.3"
 
-jsep@^1.4.0:
+jsep@^1.4.0, jsep@^1.6.0:
   version "1.6.0"
   resolved "https://registry.yarnpkg.com/jsep/-/jsep-1.6.0.tgz#21a1ebd9a4f858e6c58ffd05e3492e31d29fd8b0"
   integrity sha512-Y8Tr54CX7B5YGAwo7/n8eumidEX3Opx98RyyQVnlHqUaZcPA8uUzL2v1rshr9ypW9Q6hNjfJtg3sL+8kaNE7TA==
@@ -10866,6 +10866,15 @@ jsonpath-plus@^10.4.0:
     "@jsep-plugin/assignment" "^1.3.0"
     "@jsep-plugin/regex" "^1.0.4"
     jsep "^1.4.0"
+
+jsonpath-plus@^11.0.1:
+  version "11.3.1"
+  resolved "https://registry.yarnpkg.com/jsonpath-plus/-/jsonpath-plus-11.3.1.tgz#f6c5c8efed3c105485db0baf337acc77ec2c80b7"
+  integrity sha512-sTpaCIBTSpCx5Xuy4LgjeRbaWBa0Vx0V4KB0eqStii2FUzCi7PfY7tSoGPd8RCP31Nlto7tKBm5l5PWYktik/A==
+  dependencies:
+    "@jsep-plugin/assignment" "^1.4.0"
+    "@jsep-plugin/regex" "^1.1.0"
+    jsep "^1.6.0"
 
 jsonschema@^1.4.1, jsonschema@^1.5.0:
   version "1.5.0"
@@ -12419,15 +12428,6 @@ no-case@^3.0.4:
     lower-case "^2.0.2"
     tslib "^2.0.3"
 
-nock@^13.5.6:
-  version "13.5.6"
-  resolved "https://registry.yarnpkg.com/nock/-/nock-13.5.6.tgz#5e693ec2300bbf603b61dae6df0225673e6c4997"
-  integrity sha512-o2zOYiCpzRqSzPj0Zt/dQ/DqZeYoaQ7TUonc/xUPjCGl9WeHpNbxgVvOquXYAaJzI0M9BXV3HTzG0p8IUAbBTQ==
-  dependencies:
-    debug "^4.1.0"
-    json-stringify-safe "^5.0.1"
-    propagate "^2.0.0"
-
 node-abort-controller@^3.0.1:
   version "3.1.1"
   resolved "https://registry.yarnpkg.com/node-abort-controller/-/node-abort-controller-3.1.1.tgz#a94377e964a9a37ac3976d848cb5c765833b8548"
@@ -13710,11 +13710,6 @@ prop-types@^15.6.2, prop-types@^15.7.2, prop-types@^15.8.1:
     object-assign "^4.1.1"
     react-is "^16.13.1"
 
-propagate@^2.0.0:
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/propagate/-/propagate-2.0.1.tgz#40cdedab18085c792334e64f0ac17256d38f9a45"
-  integrity sha512-vGrhOavPSTz4QVNuBNdcNXePNdNMaO1xj9yBeH1ScQPjk/rhg9sSlCXPhMkFuaNNW/syTvYqsnbIJxMBfRbbag==
-
 property-expr@^2.0.4:
   version "2.0.6"
   resolved "https://registry.yarnpkg.com/property-expr/-/property-expr-2.0.6.tgz#f77bc00d5928a6c748414ad12882e83f24aec1e8"
@@ -14554,9 +14549,9 @@ serverless-offline@^13.0.0:
     ws "^8.18.0"
 
 serverless-offline@^14.7.2:
-  version "14.8.5"
-  resolved "https://registry.yarnpkg.com/serverless-offline/-/serverless-offline-14.8.5.tgz#d16ba2ad12ec5773eaef39a189e978e428e1f4a0"
-  integrity sha512-20TD6ccW2L+QHAW0VRVYYN+1GEMeVHDzuIqzImDVQRzcP1ZUeu9lyu2UJObA11+8CdcGcf55RrFcgKi3874BqQ==
+  version "14.8.8"
+  resolved "https://registry.yarnpkg.com/serverless-offline/-/serverless-offline-14.8.8.tgz#a1489c52df4cfd13ccffb6523451a12a5a1fcbee"
+  integrity sha512-OCzWbBVn8/CmEkkggew/1taHaG2F1zNQXHY7qb0qeCMmzWS0373tSupf42GHUOQVB/tnz0/Ylqz2hCmre/vmfA==
   dependencies:
     "@aws-sdk/client-lambda" "^3.1152.0"
     "@hapi/boom" "^10.0.1"
@@ -14572,13 +14567,11 @@ serverless-offline@^14.7.2:
     java-invoke-local "0.0.6"
     jose "^5.10.0"
     js-string-escape "^1.0.1"
-    jsonpath-plus "^10.4.0"
+    jsonpath-plus "^11.0.1"
     jsonschema "^1.5.0"
     jszip "^3.10.2"
     luxon "^3.7.2"
-    nock "^13.5.6"
     p-memoize "^7.1.1"
-    tree-kill "^1.2.2"
     tsx "4.23.14"
     velocityjs "^2.1.7"
     ws "^8.22.0"
