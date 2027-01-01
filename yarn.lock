@@ -692,12 +692,12 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/types@3.975.2", "@aws-sdk/types@^3.975.0", "@aws-sdk/types@^3.975.2":
-  version "3.975.2"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/types/-/types-3.975.2.tgz#104068b73c09ade0c42fe4f842db5ff45d7cee6d"
-  integrity sha512-i5x3rnVFwM3ILVRDwCYDEFME/ij1peaqXyS0QiQprTMlUSkjIDp/YQ54KvUkKSjowovJstHVkqafog25RzfTTg==
+"@aws-sdk/types@3.975.3", "@aws-sdk/types@^3.975.0", "@aws-sdk/types@^3.975.2":
+  version "3.975.3"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/types/-/types-3.975.3.tgz#c96fa8a77a956d15db5b4bcee06577af4043074e"
+  integrity sha512-5VCYVVtc7P0MBVX9JAPB314YecMNIgX0nHvyJkHEgJxRyD5E++5IJC/l+712+IVwvttf7gNkYV75bTomHi1EQw==
   dependencies:
-    "@smithy/types" "^4.21.0"
+    "@smithy/types" "^4.22.0"
     tslib "^2.6.2"
 
 "@aws-sdk/util-dynamodb@3.996.11", "@aws-sdk/util-dynamodb@^3.996.11":
@@ -3991,10 +3991,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@smithy/types@^4.17.2", "@smithy/types@^4.19.0", "@smithy/types@^4.20.0", "@smithy/types@^4.21.0":
-  version "4.21.0"
-  resolved "https://registry.yarnpkg.com/@smithy/types/-/types-4.21.0.tgz#39960bbe6d30aa3d42752fcd741bf5b2e12f0c3c"
-  integrity sha512-4zXqqxCPZFUQ5ByaqaCrMCiaKo2aJ7df05sVEy+hdWMtDzNXIkPoy8S0ZpgYZSrBAii/3YtLAAkfq92lNeEd0g==
+"@smithy/types@^4.17.2", "@smithy/types@^4.19.0", "@smithy/types@^4.20.0", "@smithy/types@^4.21.0", "@smithy/types@^4.22.0":
+  version "4.22.0"
+  resolved "https://registry.yarnpkg.com/@smithy/types/-/types-4.22.0.tgz#82233df8e02f3de0ed7d4e2e1fc33cb1aca48872"
+  integrity sha512-ZIa7cVLJjL65a9B7n8iQiDTWdFb9vFduXBb+Q4P7qc5JVoyuH2p1JcG2ajR88kbcdsHv3SUFsa0xZymIS5hjcg==
   dependencies:
     tslib "^2.6.2"
 
